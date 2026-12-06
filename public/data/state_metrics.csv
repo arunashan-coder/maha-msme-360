@@ -1,0 +1,27 @@
+id,label,value,unit,period,definition,status,source,note
+M01,Udyam + UAP registrations (cumulative),9429751,enterprises,01.07.2020-30.11.2025,"Udyam Registration Portal + Udyam Assist Platform; cumulative, includes informal micro units on UAP",Verified,S01,Sum of year columns in Annexure-I (2025-26 = Apr-Nov only).
+M02,Udyam-registered MSMEs (Economic Survey),6385000,enterprises,December 2025,Udyam portal (Economic Survey definition; UAP apparently excluded),Verified,S03,"62.11 lakh micro, 1.55 lakh small, 0.18 lakh medium."
+M03,Micro share of Udyam MSMEs,97.3,%,December 2025,Computed from M02 composition,Estimated,S03,62.11 / 63.85.
+M04,Employment reported on Udyam,25284000,persons,December 2025,Self-reported at registration; not independently measured,Verified,S03,
+M05,Employment reported on Udyam + UAP,29462353,persons,to 31.07.2025,Self-reported at registration,Verified,S08,
+M06,Women-owned MSMEs (Udyam + UAP),3067364,enterprises,to 31.07.2025,Ownership as declared at registration,Verified,S08,"35.3% of 87,00,197 registrations on the same base."
+M07,Maharashtra share of India Udyam + UAP,13.05,%,30.11.2025,"Computed: 94,29,751 / 7,22,32,207",Estimated,S01,IBEF reports 12.95% at 27.02.2026 (S32).
+M08,Nominal GSDP,5100597,Rs crore,2025-26 (Advance Estimates),Current prices,Verified,S03,
+M09,Real GSDP growth,7.9,%,2025-26 (AE),Constant 2011-12 prices,Verified,S03,2024-25: 7.3%.
+M10,Per capita state income,347903,Rs,2025-26 (AE),Current prices,Verified,S03,"National: Rs 2,19,575."
+M11,Share of India nominal GDP,14.0,%,2024-25 (FRE),,Verified,S03,
+M12,Merchandise exports,65912.79,USD million,FY2024-25,DGCIS state of origin,Verified,S09,"15% of India. FY2022-23: 72,437.52; FY2023-24: 67,201.71."
+M13,Merchandise exports (INR),557270.67,Rs crore,FY2024-25,DGCIS & GoM,Verified,S10,"FY2025-26 Apr-Sep: Rs 1,44,281.16 cr (partial year - do not annualise)."
+M14,Bank credit-deposit ratio,98.1,%,30.09.2025,All scheduled banks in state,Verified,S03,Deposits Rs 53.40 lakh cr; gross credit Rs 52.39 lakh cr.
+M15,Priority-sector Annual Credit Plan,806000,Rs crore,2025-26,ACP target; MSME = 66.1%,Verified,S03,
+M16,Concessional credit disbursed to MSMEs by SCBs,464031.77,Rs crore,2024-25,Per RBI via Ministry of MSME,Verified,S12,"2022-23: 3,26,353.90; 2023-24: 4,38,730.12."
+M17,CGTMSE guarantees approved (Maharashtra),238128,guarantees,2024-25,Credit Guarantee Scheme for MSEs,Corroborated,S26,"Amount Rs 39,989 cr; 2022-23: 66,055 / Rs 11,926 cr."
+M18,PMEGP units assisted (Maharashtra incl. Daman & Diu),13211,units,FY2021-22 to 29.07.2025,Margin-money-linked micro units,Verified,S27,"Estimated employment 1,05,688."
+M19,RAMP: MSMEs benefited in Maharashtra (Ministry count),64752,MSMEs,to Dec 2025,Ministry Annexure,Verified,S04,"State reports 1.85 lakh beneficiaries / ~94,000 unique MSMEs by July 2026 (S05) - different counting basis."
+M20,RAMP funds received by Maharashtra,189.49,Rs crore,programme to March 2027 (reported July 2026),Reported by MSSIDC,Corroborated,S05,Not reconciled with a Ministry release statement.
+M21,Unemployment rate (15+),3.3,%,PLFS 2023-24,Usual status,Verified,S03,LFPR 59.0%; female LFPR 40.1%.
+M22,FDI share Oct 2019-Mar 2025,31.0,%,Oct 2019-Mar 2025,DPIIT,Verified,S03,
+M23,Fiscal deficit,2.7,% of GSDP,2025-26 BE,,Verified,S03,Debt stock 18.3% of GSDP.
+M24,State budget net expenditure,769467,Rs crore,2026-27 BE,,Verified,S11,"Capital outlay Rs 97,498 cr."
+M25,Startups share of India,17.0,%,10.02.2026,DPIIT-recognised,Verified,S03,
+M26,MIDC industrial areas,289,areas,MIDC website (undated),MIDC-developed,Unverified,S23,"MIDC site shows both 289 areas/66,273 ha and 300 areas/1,01,171 ha - disputed."

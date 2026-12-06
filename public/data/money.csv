@@ -1,0 +1,12 @@
+id,name,funding_source,department,scheme,fy,unit,source,status,note,verified,total_outlay,budget_estimate,revised_estimate,admin_sanction,financial_sanction,funds_released,contract_value,actual_expenditure,committed_expenditure,unspent_balance,utilisation_pct
+F01,RAMP - national programme,Central + World Bank loan,Ministry of MSME,SC01,FY2022-23 to FY2026-27,Rs crore,S06,Verified,"USD 808 mn; World Bank Rs 3,750 cr; GoI Rs 2,312.45 cr.",2026-12-06,6062.45,,,,,,,,,,
+F02,RAMP - SIP gap funding approved (all States/UTs),Central,Ministry of MSME,SC01,cumulative to Dec 2025,Rs crore,S04,Verified,"Earlier answer (Mar 2025) cited Rs 3,146 cr - figures differ by date.",2026-12-06,,,,3031.77,,,,,,,
+F03,RAMP - World Bank reimbursement claimed,World Bank,Ministry of MSME,SC01,cumulative to Dec 2025,Rs crore,S04,Verified,"USD 257.23 mn against DLIs. This is a claim on the loan, not state expenditure.",2026-12-06,,,,,,2156.6,,,,,
+F04,RAMP - Maharashtra receipts,Central (via RAMP),MSSIDC,SC01,programme to March 2027,Rs crore,S05,Corroborated,Reported by MSSIDC; utilisation not published.,2026-12-06,,,,,,189.49,,,,,
+F05,Maharashtra State Budget - net expenditure,State,Finance Department,-,2026-27 BE,Rs crore,S11,Verified,"2025-26 RE: Rs 7,55,920 cr.",2026-12-06,,769467,,,,,,,,,
+F06,Maharashtra capital outlay,State,Finance Department,-,2026-27 BE,Rs crore,S11,Verified,"2025-26 RE: Rs 97,959 cr.",2026-12-06,,97498,,,,,,,,,
+F07,Annual plan (department-wise) outlay,State,Planning Department,-,2026-27,Rs crore,S36,Corroborated,"Energy dept highest at Rs 27,963 cr.",2026-12-06,,208886.16,,,,,,,,,
+F08,"Industry, MSME & employment provisions (headline)",State,Industries Department,-,2026-27 BE,Rs crore,S35,Unverified,Newspaper headline figure. Check Demand for Grants before use.,2026-12-06,,1061,,,,,,,,,
+F09,Invest Maharashtra agency outlay,State,Industries Department,SC19,MIISP 2025 period,Rs crore,S15,Corroborated,Multi-year; annual split unavailable.,2026-12-06,3000,,,,,,,,,,
+F10,PMEGP margin money - national,Central,Ministry of MSME,SC02,FY2024-25 (to 28.01.2025),Rs crore,S38,Verified,State-wise funds are not allotted (central sector scheme). Utilisation 83% at date - partial year.,2026-12-06,,1843,,,,,,1528.77,,,83.0
+F11,CGTMSE guarantees approved - Maharashtra,Central (guarantee),CGTMSE,SC05,FY2024-25,Rs crore,S26,Corroborated,"Guarantee cover, not government expenditure. Do not add to budgets.",2026-12-06,,,,,39989,,,,,,

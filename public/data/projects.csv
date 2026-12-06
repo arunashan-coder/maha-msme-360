@@ -1,0 +1,11 @@
+id,name,owner,district,funding,stage,source,status,tender_ref,estimated_value,awarded_value,deadline,live
+PR01,MSME Commissionerate set-up,Industries Department,Statewide,State,Operational (GR July 2026),S16;S33,Corroborated,,,,,False
+PR02,Business Facilitation Centres in all 36 districts (RAMP),MSSIDC,All 36,RAMP,Operational (reported),S05,Corroborated,,,,,False
+PR03,RAMP export Business Accelerator with IIM Mumbai,MSSIDC / IIM Mumbai,Statewide,RAMP,Under implementation,S05,Corroborated,,,,,False
+PR04,Invest Maharashtra digital platform,Invest Maharashtra,Statewide,State budget,Announced (Budget 2026-27),S34,Corroborated,,,,,False
+PR05,MSME centres in every district,MSME Commissionerate,All 36,State budget,Announced (Budget 2026-27),S34,Corroborated,,,,,False
+PR06,"MSME Extension Centre, Waluj",Office of DC(MSME),Chhatrapati Sambhajinagar,Central (TCEC),Operational,S12,Verified,,,,,False
+PR07,"MSME Extension Centre, Solapur",Office of DC(MSME),Solapur,Central (TCEC),Approved 16.12.2025,S12,Verified,,,,,False
+PR08,"MIDC greenfield industrial areas - Dighi-Mangaon, Khalapur",MIDC,Raigad,MIDC,Proposed,S40,Verified,,,,,False
+PR09,"MIDC plug-and-play sheds, Additional Butibori (MIDC/MahaTenders/2025/06)",MIDC,Nagpur,MIDC,Tendered 2025 - outcome not verified,S40,Historical,,,,,False
+PR10,Gadchiroli steel hub,State / private investors,Gadchiroli,State budget,Announced (Budget 2026-27),S34,Unverified,,,,,False
