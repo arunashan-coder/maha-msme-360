@@ -1,3 +1,5 @@
+# ARCHIVED SEED: generated the v1.0 dataset on 2026-12-06. Do NOT run for updates.
+# The source of truth is public/data/maha_msme_360_data.json; edit it and run scripts/build.py.
 """Builds the MAHA-MSME 360 dataset (JSON) from researched, source-tagged values.
 Every record carries status (Verified/Corroborated/Estimated/Historical/Unverified/Unavailable),
 period and source id. Nothing here is invented: where a value was not found it is null + Unavailable."""

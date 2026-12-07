@@ -288,19 +288,21 @@ const NAV = [
 ];
 const TITLES = Object.fromEntries(NAV.flatMap(([, it]) => it.map(([k, , t]) => [k, t])));
 $('#nav').innerHTML = NAV.map(([sec, items]) => `<div class="sec">${sec}</div>` + items.map(([k, i, t]) => `<a href="#${k}" data-k="${k}" title="${esc(t)}"><i>${i}</i><b>${esc(t)}</b></a>`).join('')).join('');
-$('#cutoff').textContent = 'Research cut-off ' + D.meta.research_cutoff;
+$('#cutoff').textContent = 'Data updated ' + (D.meta.last_updated || D.meta.research_cutoff);
 
 function page(key, lede, body) { return `<div class="crumb">MAHA-MSME 360 › ${esc(TITLES[key] || key)}</div><h1>${esc(TITLES[key] || key)}</h1><p class="lede">${lede}</p>${body}`; }
 const M = Object.fromEntries(D.metrics.map(m => [m.id, m]));
 function kpi(id, label) { const m = M[id]; return `<div class="card kpi"><div class="l">${esc(label || m.label)}</div><div class="v">${fmtVal(m.value, m.unit)}</div><div class="m">${chip(m.status)} <span>${esc(m.period)}</span> · ${srcLinks(m.source)}</div></div>`; }
 
+function todayISO() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function feedList(items) { if (!items || !items.length) return '<p class="muted small">Nothing recorded.</p>'; return '<ul class="clean small">' + items.map(x => `<li>${x.date ? `<b>${esc(x.label || x.date)}</b> · ` : ''}${esc(x.text)} ${x.status ? chip(x.status) : ''} ${x.source ? srcLinks(x.source) : ''}</li>`).join('') + '</ul>'; }
 const V = {};
 V.command = () => {
   const top = D.opportunities.slice().sort((a, b) => oppScore(b) - oppScore(a)).slice(0, 6);
   const ds = districtScores(); const topD = D.districts.slice().sort((a, b) => (ds[b.id].score ?? -1) - (ds[a.id].score ?? -1)).slice(0, 8);
   const reg = D.registrations_by_year;
   const cov = coverageStats();
-  return page('command', 'State-wide overview. Every number shows its period, its status and a source link; hover a status chip for its meaning. Click any district on the map to open its profile.', `
+  return page('command', `Last data update: <b>${esc(D.meta.last_updated || D.meta.research_cutoff)}</b>. ` + 'State-wide overview. Every number shows its period, its status and a source link; hover a status chip for its meaning. Click any district on the map to open its profile.', `
   <div class="grid g6">${kpi('M01', 'Udyam + UAP registrations')}${kpi('M02', 'Udyam-registered (Economic Survey)')}${kpi('M05', 'Employment reported (self-declared)')}${kpi('M12', 'Merchandise exports')}${kpi('M16', 'Concessional MSME credit (SCBs)')}${kpi('M24', 'State budget 2026-27')}</div>
   <div class="grid g6" style="margin-top:12px">
    <div class="card kpi"><div class="l">Schemes tracked</div><div class="v">${D.schemes.length}</div><div class="m">${D.schemes.filter(s => /Active/.test(s.status)).length} active · ${D.schemes.filter(s => s.confidence === 'Unverified').length} need verification</div></div>
@@ -318,25 +320,13 @@ V.command = () => {
     <div class="tiny">Score 0–100 from normalised indicators; weights editable in District Explorer. Coverage shown separately.</div></div>
   </div>
   <div class="grid g3" style="margin-top:12px">
-   <div class="card"><h2>Major developments since the previous report</h2><ul class="clean small">
-    <li>Udyam + UAP registrations reached <b>94.3 lakh</b> (Nov 2025) — up from 36.7 lakh Udyam-only in Dec 2023, mostly through the Udyam Assist Platform. ${srcLinks('S01;S02')}</li>
-    <li><b>MIISP 2025</b> notified 31.12.2025; Industries Dept renamed Industries, Investment & Services. ${srcLinks('S14')}</li>
-    <li>Directorate of Industries split into <b>three commissionerates</b> incl. a new MSME Commissionerate (GR, July 2026). ${srcLinks('S16')}</li>
-    <li>Ajit Pawar died 28.01.2026; CM Fadnavis took Finance & Planning; Sunetra Pawar became Deputy CM. ${srcLinks('S21')}</li>
-    <li>Exports fell from US$72.4 bn (FY23) to US$65.9 bn (FY25). ${srcLinks('S09')}</li>
-    <li>RAMP ends March 2027 — MSSIDC plans a final-phase impact assessment. ${srcLinks('S05')}</li></ul></div>
-   <div class="card"><h2>Important appointments & transfers (2026)</h2><ul class="clean small">
-    <li>Manisha Patankar-Mhaiskar — Chief Secretary (30.11.2026). ${srcLinks('S18')}</li>
-    <li>Prerna Deshbhratar — Commissioner MSME & MD MSSIDC (July 2026). ${srcLinks('S17')}</li>
-    <li>Deependra Singh Kushwah — CEO, MIDC (June 2026). ${srcLinks('S19')}</li>
-    <li>Kadambari Balkawade — Development Commissioner (Industries) (June 2026). ${srcLinks('S20')}</li>
-    <li>Vikas Pansare (ex-MSSIDC MD) — Director of Tourism. ${srcLinks('S17')}</li></ul>
-    <div class="tiny">District-level postings (Collectors, GM-DICs) were not verified in this release.</div></div>
+   <div class="card"><h2>Major developments</h2>${feedList(D.feeds.developments)}</div>
+   <div class="card"><h2>Important appointments & transfers</h2>${feedList(D.feeds.appointments)}<div class="tiny">District-level postings (Collectors, GM-DICs) are verified only where listed in People Intelligence.</div></div>
    <div class="card"><h2>Opportunities requiring action</h2>${top.map(o => `<div style="display:flex;justify-content:space-between;gap:8px;margin:5px 0"><a href="#" data-open="opp:${o.id}">${esc(o.name)}</a><span class="score">${oppScore(o).toFixed(0)}</span></div><div class="tiny">${esc(oppClass(o))} · pilot: ${esc(o.pilot_district)}</div>`).join('')}<p class="tiny" style="margin-top:8px">Analyst concepts, not government commitments. <a href="#radar">Open Opportunity Radar →</a></p></div>
   </div>
   <div class="grid g2" style="margin-top:12px">
-   <div class="card"><h2>Upcoming deadlines</h2><ul class="clean small"><li><b>March 2027</b> — RAMP programme window closes (state funding reported "till March 2027"). ${srcLinks('S05')}</li><li><b>~30.12.2030</b> — MIISP 2025 validity ends. ${srcLinks('S13')}</li><li>No live tender deadlines verified. Import tenders via <a href="#projects">Projects</a>.</li>${P.crm.filter(c => c.due).sort((a, b) => a.due.localeCompare(b.due)).slice(0, 5).map(c => `<li><b>${esc(c.due)}</b> — ${esc(c.title)} <span class="pill">personal</span></li>`).join('')}</ul></div>
-   <div class="card"><h2>New policies & government resolutions</h2><ul class="clean small"><li>MIISP 2025 GR (31.12.2025) ${srcLinks('S13;S14')}</li><li>Budget 2026-27: MSME Commissionerate, MSME centres in every district, Invest Maharashtra digital platform ${srcLinks('S33;S34')}</li><li>GR restructuring Directorate of Industries (July 2026) ${srcLinks('S16')}</li><li>Maharashtra Industrial Development (Amendment) Ordinance 2026 (16.06.2026) — content not analysed</li><li>MSME classification revised from 01.04.2025 (micro ≤ ₹2.5 cr investment / ₹10 cr turnover) ${srcLinks('S07')}</li></ul></div>
+   <div class="card"><h2>Upcoming deadlines</h2>${feedList(D.feeds.deadlines.filter(x => !x.date || x.date >= todayISO()))}<ul class="clean small">${D.projects.filter(p => p.deadline && p.deadline >= todayISO()).length ? '' : '<li>No live tender deadlines verified. Import tenders via <a href="#projects">Projects</a>.</li>'}${P.crm.filter(c => c.due).sort((a, b) => a.due.localeCompare(b.due)).slice(0, 5).map(c => `<li><b>${esc(c.due)}</b> — ${esc(c.title)} <span class="pill">personal</span></li>`).join('')}</ul></div>
+   <div class="card"><h2>New policies & government resolutions</h2>${feedList(D.feeds.policies)}</div>
   </div>`);
 };
 V.command.after = () => bindMap($('#cmdMap'), n => openDistrict(n));
@@ -351,7 +341,8 @@ V.changed = () => {
    <li><b>Manufacturing is a much smaller share</b> of new registrations (≈19–20% in the six largest districts in FY23) than the 37% claimed.</li>
    <li><b>Export momentum has reversed</b>: total state exports fell about 9% between FY23 and FY25 while Tamil Nadu and Telangana grew.</li>
    <li><b>Several "statistics" were national vendor surveys</b> (digital maturity, software adoption, credit gap). They are retained only as unverified notes.</li></ul></div>
-  <div class="bar-row"><select id="auF"><option value="">All statuses</option>${Object.keys(counts).map(k => `<option>${k}</option>`).join('')}</select>${expBtns('audit')}</div>
+  <div class="card" style="margin-top:12px"><h2>Weekly update log</h2>${(D.update_log || []).map(u => `<div style="margin:6px 0"><b>${esc(u.date)}</b> · ${esc(u.summary)}${u.changes && u.changes.length ? '<ul class="clean small">' + u.changes.map(c => `<li>${esc(c.text)} ${c.source ? srcLinks(c.source) : ''}</li>`).join('') + '</ul>' : ''}</div>`).join('') || '<p class="muted small">No weekly updates yet.</p>'}</div>
+  <h2 style="margin-top:14px">Audit of the earlier report</h2><div class="bar-row"><select id="auF"><option value="">All statuses</option>${Object.keys(counts).map(k => `<option>${k}</option>`).join('')}</select>${expBtns('audit')}</div>
   <div id="auT">${auditTable('')}</div>`);
 };
 function auditTable(f) { return table('audit', [{ h: 'Metric', v: r => r.metric }, { h: 'Previous value', v: r => r.previous_value }, { h: 'Prev. period', v: r => r.previous_period }, { h: 'Latest value', v: r => r.latest_value }, { h: 'Current period', v: r => r.current_period }, { h: 'Status', v: r => r.status, html: r => chip(r.status) }, { h: 'Confidence', v: r => r.confidence }, { h: 'Source', v: r => r.latest_source, html: r => srcLinks(r.latest_source) }, { h: 'Analyst commentary', v: r => r.commentary }], D.audit.filter(r => !f || r.status === f)); }
