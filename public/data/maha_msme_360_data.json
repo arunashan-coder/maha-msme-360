@@ -442,20 +442,20 @@
   },
   {
    "id": "S49",
-   "title": "PIB: Ministry of MSME support for exports - 65 Export Facilitation Centres in field offices (publication date approximate)",
+   "title": "PIB: Support to MSME exporters - 65 Export Facilitation Centres in field offices (03.04.2025)",
    "org": "PIB / Ministry of MSME",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2118323",
    "type": "Central government",
-   "published": "2025-01-01",
+   "published": "2025-04-03",
    "retrieved": "2026-12-08"
   },
   {
    "id": "S50",
-   "title": "Lok Sabha AU1771: Export Facilitation Centres - functions and activities (date approximate)",
+   "title": "Lok Sabha USQ 1771 (10.02.2026): Export Facilitation Centres - functions and activities",
    "org": "Ministry of MSME",
    "url": "https://eparlib.sansad.in/bitstream/123456789/3021940/1/AU1771_lVp4c4.pdf",
    "type": "Parliament answer",
-   "published": "2025-01-01",
+   "published": "2026-02-10",
    "retrieved": "2026-12-08"
   },
   {
@@ -673,6 +673,159 @@
    "type": "Secondary reference",
    "published": "2016-12-01",
    "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S75",
+   "title": "SLBC Maharashtra: Agenda & Background Papers of 173rd SLBC Meeting (19.11.2026), data as on 30.09.2026",
+   "org": "SLBC Maharashtra (Bank of Maharashtra, convenor)",
+   "url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/cf346787-6a22-484e-b9af-fe73700db4d4.pdf",
+   "type": "Bank (SLBC)",
+   "published": "2026-11-19",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S76",
+   "title": "Maharashtra Industrial Development (Amendment) Ordinance, 2026 (Mah. Ord. VII of 2026), promulgated 16.06.2026",
+   "org": "Government of Maharashtra (via PRS Legislative Research)",
+   "url": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/Ord7of2026MH.pdf",
+   "type": "State legislation",
+   "published": "2026-06-16",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S77",
+   "title": "Maharashtra Industrial Development (Amendment) Bill, 2026 (L.A. Bill XXXVI of 2026), introduced 24.06.2026",
+   "org": "Maharashtra Legislative Assembly (via PRS Legislative Research)",
+   "url": "https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/Bill36of2026MH.pdf",
+   "type": "State legislation",
+   "published": "2026-06-24",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S78",
+   "title": "Indian Masterminds: Maharashtra IAS transfer - Atul Patne, Shaila A and Swati Mhase-Patil (18.11.2026)",
+   "org": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/ias-news/maharashtra-ias-transfer-three-officers-251171/",
+   "type": "News (reproduces order)",
+   "published": "2026-11-18",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S79",
+   "title": "IndiGlobal Media: Maharashtra transfers three senior IAS officers (18.11.2026)",
+   "org": "IndiGlobal Media Network",
+   "url": "https://indiglobalmedia.com/maharashtra-transfers-three-senior-ias-officers-assigns-new-leadership-to-key-departments/",
+   "type": "News",
+   "published": "2026-11-18",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S80",
+   "title": "Indian Masterminds: Ashima Mittal Mumbai City Collector, Anmol Sagar to Jalna (GAD order 03.12.2026)",
+   "org": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/maharashtra-ias-transfers-ashima-mittal-mumbai-collector-255453/",
+   "type": "News (reproduces order)",
+   "published": "2026-12-04",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S81",
+   "title": "Elets eGov: Maharashtra transfers four IAS officers, Ashima Mittal named Mumbai City Collector (04.12.2026)",
+   "org": "Elets eGov",
+   "url": "https://egov.eletsonline.com/2026/12/maharashtra-transfers-four-ias-officers-ashima-mittal-named-mumbai/",
+   "type": "News",
+   "published": "2026-12-04",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S82",
+   "title": "Pune Collectorate: Collector Office page (live page, undated)",
+   "org": "Collector Office, Pune",
+   "url": "https://pune.gov.in/divisions/collector-office/",
+   "type": "State government",
+   "published": "2026-12-08",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S83",
+   "title": "Punekar News: Pune Collector sets Nov 25 tender deadline for Hinjewadi road works (20.11.2026)",
+   "org": "Punekar News",
+   "url": "https://www.punekarnews.in/?p=249413",
+   "type": "News",
+   "published": "2026-11-20",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S84",
+   "title": "Free Press Journal: Nashik Collector says administration is addressing industrial issues (03.12.2026)",
+   "org": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/pune/nashik-collector-says-administration-is-addressing-industrial-issues-through-multiple-channels",
+   "type": "News",
+   "published": "2026-12-03",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S85",
+   "title": "Navbharat Live: Collector Ayush Prasad at Udyog Mitra meeting, Nashik (27.06.2026)",
+   "org": "Navbharat Live",
+   "url": "https://navbharatlive.com/maharashtra/nashik/collector-ayush-prasad-industry-mitra-nashik-meeting-ten-crore-power-fund-1824637.html",
+   "type": "News",
+   "published": "2026-06-27",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S86",
+   "title": "PIB Mumbai: DGFT and Maharashtra Government organise workshop to promote FTA benefits among exporters (04.12.2026)",
+   "org": "PIB / Ministry of Commerce & Industry",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345536",
+   "type": "Central government",
+   "published": "2026-12-04",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S87",
+   "title": "News On AIR: Parliament Winter Session scheduled from December 21 to 30 (05.12.2026)",
+   "org": "News On AIR (Prasar Bharati)",
+   "url": "https://newsonair.gov.in/parliaments-winter-session-scheduled-from-december-21-to-30/",
+   "type": "Central government",
+   "published": "2026-12-05",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S88",
+   "title": "IANS via Social News XYZ: Maha govt tables supplementary demands of Rs 91,118.18 crore (07.12.2026)",
+   "org": "IANS",
+   "url": "https://www.socialnews.xyz/2026/12/07/maha-govt-tables-supplementary-demands-of-rs-91118-18-crore",
+   "type": "News",
+   "published": "2026-12-07",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S89",
+   "title": "Nagpur Today: Winter Session Day 1, Rs 91,118 crore supplementary demands; session to 18 December (07.12.2026)",
+   "org": "Nagpur Today",
+   "url": "https://www.nagpurtoday.in/maharashtra-winter-session-day-1-%E2%82%B991118-crore-supplementary-demands-delimitation-debate-and-farmers-issues-dominate-nagpur-assembly/",
+   "type": "News",
+   "published": "2026-12-07",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S90",
+   "title": "MIDC: About MIDC (new site midc.maharashtra.gov.in) - board composition, 300 industrial areas",
+   "org": "MIDC",
+   "url": "https://midc.maharashtra.gov.in/en/about-midc/",
+   "type": "State government",
+   "published": "2026-12-08",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S91",
+   "title": "Free Press Journal: Ayush Prasad assumes office as Nashik Collector (08.10.2025)",
+   "org": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/pune/ayush-prasad-assumes-office-as-nashik-collector-emphasises-efficiency-accountability",
+   "type": "News",
+   "published": "2025-10-08",
+   "retrieved": "2026-12-08"
   }
  ],
  "metrics": [
@@ -827,8 +980,8 @@
    "period": "30.09.2025",
    "definition": "All scheduled banks in state",
    "status": "Verified",
-   "source": "S03",
-   "note": "Deposits Rs 53.40 lakh cr; gross credit Rs 52.39 lakh cr."
+   "source": "S03;S75",
+   "note": "Deposits Rs 53.40 lakh cr; gross credit Rs 52.39 lakh cr. SLBC 173rd agenda reports a state CD ratio of 99% as of 30.06.2026 (S75, SLBC basis)."
   },
   {
    "id": "M15",
@@ -954,13 +1107,35 @@
   {
    "id": "M26",
    "label": "MIDC industrial areas",
-   "value": 289,
+   "value": 300,
    "unit": "areas",
-   "period": "MIDC website (undated)",
+   "period": "MIDC website, retrieved 08.12.2026",
    "definition": "MIDC-developed",
-   "status": "Unverified",
-   "source": "S23",
-   "note": "MIDC site shows both 289 areas/66,273 ha and 300 areas/1,01,171 ha - disputed."
+   "status": "Verified",
+   "source": "S90;S23",
+   "note": "New MIDC site states 300 industrial areas over about 1,01,171.41 ha. The old page (S23) showed both 289 areas/66,273 ha and 300 areas/1,01,171 ha."
+  },
+  {
+   "id": "M27",
+   "label": "MSME credit outstanding, all banks (SLBC)",
+   "value": 666880,
+   "unit": "Rs crore",
+   "period": "30.09.2026",
+   "definition": "Total MSME outstanding in the SLBC agency-wise NPA table (Agenda 2.i)",
+   "status": "Verified",
+   "source": "S75",
+   "note": "MSME NPA Rs 27,529 cr on the same table."
+  },
+  {
+   "id": "M28",
+   "label": "MSME NPA ratio, all banks (SLBC)",
+   "value": 4.12,
+   "unit": "%",
+   "period": "30.09.2026",
+   "definition": "MSME NPA as % of MSME outstanding, SLBC Agenda 2.i",
+   "status": "Verified",
+   "source": "S75",
+   "note": "Agriculture NPA ratio 11.03% on the same table."
   }
  ],
  "registrations_by_year": {
@@ -3317,9 +3492,9 @@
    "kind": "Political",
    "affiliation": "Shiv Sena",
    "level": "State",
-   "source": "S22",
-   "status": "Corroborated",
-   "note": "Political oversight of Industries, Investment & Services Department; financial sanction rests with department/Finance.",
+   "source": "S22;S86;S90",
+   "status": "Verified",
+   "note": "Political oversight of Industries, Investment & Services Department; financial sanction rests with department/Finance. Re-confirmed as Industries Minister by PIB (04.12.2026) and as MIDC Chairman on the MIDC board page (S90).",
    "email": "min.industry@maharashtra.gov.in",
    "phone": null,
    "email_note": "Industries Minister's office address as published on MIDC board page (S23)"
@@ -3331,9 +3506,9 @@
    "kind": "Political",
    "affiliation": null,
    "level": "State",
-   "source": "S23",
+   "source": "S23;S90",
    "status": "Verified",
-   "note": "",
+   "note": "Re-confirmed as MIDC Vice-Chairman on the new MIDC site (Dec 2026).",
    "email": null,
    "phone": null,
    "email_note": "Not collected - use official department channels"
@@ -3373,9 +3548,9 @@
    "kind": "Bureaucrat",
    "affiliation": "IAS",
    "level": "State",
-   "source": "S16",
-   "status": "Corroborated",
-   "note": "Issued the July 2026 restructuring GR; posted Dec 2024.",
+   "source": "S16;S86",
+   "status": "Verified",
+   "note": "Issued the July 2026 restructuring GR; posted Dec 2024. Named as Principal Secretary, Department of Industries in PIB release of 04.12.2026.",
    "email": "psec.industry@maharashtra.gov.in",
    "phone": null,
    "email_note": "Principal Secretary (Industry) office address as published on MIDC board page (S23)"
@@ -3383,13 +3558,13 @@
   {
    "id": "P09",
    "name": "Kadambari Balkawade",
-   "designation": "Development Commissioner (Industries), Directorate of Industries (from June 2026); IAS 2010",
+   "designation": "Commissioner (Exports and Industries), Directorate of Industries (title as given by PIB, 04.12.2026); posted Development Commissioner (Industries) June 2026; IAS 2010",
    "kind": "Bureaucrat",
    "affiliation": "IAS",
    "level": "State",
-   "source": "S20",
-   "status": "Corroborated",
-   "note": "Post title may have changed with the July 2026 creation of the Commissionerate of Industries - verify.",
+   "source": "S20;S86",
+   "status": "Verified",
+   "note": "Title updated from the PIB release; the July 2026 restructuring changed post titles. Exact GR wording of the post not seen.",
    "email": null,
    "phone": null,
    "email_note": "Not collected - use official department channels"
@@ -3401,9 +3576,9 @@
    "kind": "Bureaucrat",
    "affiliation": "IAS",
    "level": "State",
-   "source": "S19;S41",
-   "status": "Corroborated",
-   "note": "Earlier Development Commissioner (Industries).",
+   "source": "S19;S41;S90",
+   "status": "Verified",
+   "note": "Earlier Development Commissioner (Industries). Listed as CEO and Member Secretary on the MIDC board page (S90, Dec 2026).",
    "email": null,
    "phone": null,
    "email_note": "Not collected - use official department channels"
@@ -3481,13 +3656,13 @@
   {
    "id": "P16",
    "name": "Shaila A",
-   "designation": "Secretary (Textile), Co-operation, Marketing & Textile Dept (July 2026); IAS 2003",
+   "designation": "Former Secretary (Textile), Co-operation, Marketing & Textile Dept (July to Nov 2026); Secretary, Women and Child Development Department from Nov 2026; IAS 2003",
    "kind": "Bureaucrat",
    "affiliation": "IAS",
    "level": "State",
-   "source": "S17",
-   "status": "Corroborated",
-   "note": "",
+   "source": "S17;S78;S79",
+   "status": "Historical",
+   "note": "Moved out of Textile in the orders reported 17-18 Nov 2026; succeeded by Atul Patne (P21).",
    "email": null,
    "phone": null,
    "email_note": "Not collected - use official department channels"
@@ -3544,6 +3719,76 @@
    "source": "S09",
    "status": "Corroborated",
    "note": "Answered export question March 2026.",
+   "email": null,
+   "phone": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P21",
+   "name": "Atul Nilkantha Patne",
+   "designation": "Principal Secretary, Textile Department (from Nov 2026); IAS 1999",
+   "kind": "Bureaucrat",
+   "affiliation": "IAS",
+   "level": "State",
+   "source": "S78;S79",
+   "status": "Corroborated",
+   "note": "Earlier Principal Secretary, Administrative Innovation, Excellence and Good Governance (GAD).",
+   "email": null,
+   "phone": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P22",
+   "name": "Jitendra Dudi",
+   "designation": "District Collector, Pune",
+   "kind": "Bureaucrat",
+   "affiliation": "IAS",
+   "level": "District",
+   "source": "S82;S83",
+   "status": "Verified",
+   "note": "Named on the Pune Collectorate page and in news of 20.11.2026. District rotation check, Dec 2026.",
+   "email": null,
+   "phone": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P23",
+   "name": "Ayush Prasad",
+   "designation": "District Collector, Nashik (took charge 08.10.2025); IAS 2015",
+   "kind": "Bureaucrat",
+   "affiliation": "IAS",
+   "level": "District",
+   "source": "S84;S85;S91",
+   "status": "Corroborated",
+   "note": "Named as Collector in news of 27.06.2026 and 03.12.2026. The nashik.gov.in collector profile page still shows the previous Collector and is stale.",
+   "email": null,
+   "phone": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P24",
+   "name": "Ashima Mittal",
+   "designation": "District Collector, Mumbai City (GAD order 03.12.2026); IAS 2018",
+   "kind": "Bureaucrat",
+   "affiliation": "IAS",
+   "level": "District",
+   "source": "S80;S81",
+   "status": "Corroborated",
+   "note": "Earlier Collector, Jalna. Replaced Aanchal Goyal.",
+   "email": null,
+   "phone": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P25",
+   "name": "Anmol Sagar",
+   "designation": "District Collector, Jalna (GAD order 03.12.2026); IAS 2019",
+   "kind": "Bureaucrat",
+   "affiliation": "IAS",
+   "level": "District",
+   "source": "S80;S81",
+   "status": "Corroborated",
+   "note": "Earlier Commissioner, Bhiwandi-Nizampur City Municipal Corporation.",
    "email": null,
    "phone": null,
    "email_note": "Not collected - use official department channels"
@@ -5753,6 +5998,30 @@
    "committed_expenditure": null,
    "unspent_balance": null,
    "utilisation_pct": null
+  },
+  {
+   "id": "F12",
+   "name": "Supplementary demands tabled in the winter session",
+   "funding_source": "State",
+   "department": "Finance Department",
+   "scheme": "-",
+   "fy": "2026-27 (winter session batch)",
+   "unit": "Rs crore",
+   "source": "S88;S89",
+   "status": "Corroborated",
+   "note": "total_outlay holds the amount sought in this batch, not expenditure. Monsoon session batch was Rs 97,706.40 cr (S88). Department-wise split not yet seen; no Industries or MSME line reported.",
+   "verified": "2026-12-08",
+   "total_outlay": 91118.18,
+   "budget_estimate": null,
+   "revised_estimate": null,
+   "admin_sanction": null,
+   "financial_sanction": null,
+   "funds_released": null,
+   "contract_value": null,
+   "actual_expenditure": null,
+   "committed_expenditure": null,
+   "unspent_balance": null,
+   "utilisation_pct": null
   }
  ],
  "projects": [
@@ -6099,7 +6368,7 @@
     7
    ],
    "capability": "Existing capability + new module",
-   "evidence": "131 ODOP products across 36 districts; Maharashtra exports declining while TN/Telangana grow",
+   "evidence": "131 ODOP products across 36 districts; Maharashtra exports declining while TN/Telangana grow; Industries Minister called for doubling exports at the DGFT FTA workshop (PIB, Dec 2026)",
    "pilot_district": "Solapur, Jalgaon, Ratnagiri",
    "first_contact": "Commissioner of Industries (Export division)",
    "confidence": "Medium",
@@ -6129,7 +6398,7 @@
     8
    ],
    "capability": "Partnership",
-   "evidence": "Rs 31,039 cr pending on Samadhaan nationally; Maharashtra concessional MSME credit Rs 4.64 lakh cr",
+   "evidence": "Rs 31,039 cr pending on Samadhaan nationally; Maharashtra concessional MSME credit Rs 4.64 lakh cr; SLBC: MSME credit outstanding Rs 6.67 lakh cr with 4.12% NPA at 30.09.2026",
    "pilot_district": "Thane, Pune",
    "first_contact": "SLBC convenor (Bank of Maharashtra)",
    "confidence": "Low",
@@ -6214,7 +6483,7 @@
     6
    ],
    "capability": "New build / partnership",
-   "evidence": "District data (exports, CD ratio, DDP) is scattered; this dashboard itself shows the gaps",
+   "evidence": "District data (exports, CD ratio, DDP) is scattered; this dashboard itself shows the gaps; SLBC: eight districts below 80% CD ratio, Gadchiroli 34.30% (June 2026)",
    "pilot_district": "Nashik, Nagpur",
    "first_contact": "MSME Commissionerate",
    "confidence": "Medium",
@@ -6504,14 +6773,50 @@
     "label": "Jul 2026",
     "text": "Directorate of Industries split into three commissionerates, including a new MSME Commissionerate.",
     "source": "S16"
+   },
+   {
+    "date": "2026-11-19",
+    "label": "Nov 2026",
+    "text": "SLBC 173rd agenda: MSME credit outstanding Rs 6,66,880 cr at 30.09.2026 with a 4.12% NPA ratio; state CD ratio 99% at 30.06.2026; Gadchiroli 34.30%.",
+    "source": "S75"
+   },
+   {
+    "date": "2026-12-04",
+    "label": "4 Dec 2026",
+    "text": "DGFT and the Industries Department held an FTA workshop for exporters; the Industries Minister called for doubling state exports.",
+    "source": "S86"
+   },
+   {
+    "date": "2026-12-07",
+    "label": "7 Dec 2026",
+    "text": "Legislature winter session opened in Nagpur; the CM tabled Rs 91,118.18 cr of supplementary demands for 2026-27. No industry line reported so far.",
+    "source": "S88;S89"
    }
   ],
   "appointments": [
+   {
+    "date": "2026-12-04",
+    "label": "4 Dec 2026",
+    "text": "Kadambari Balkawade named as Commissioner (Exports and Industries), Directorate of Industries, in a PIB release.",
+    "source": "S86"
+   },
+   {
+    "date": "2026-12-03",
+    "label": "3 Dec 2026",
+    "text": "Ashima Mittal, Collector Mumbai City; Anmol Sagar, Collector Jalna.",
+    "source": "S80;S81"
+   },
    {
     "date": "2026-11-30",
     "label": "30 Nov 2026",
     "text": "Manisha Patankar-Mhaiskar, Chief Secretary.",
     "source": "S18"
+   },
+   {
+    "date": "2026-11-17",
+    "label": "Nov 2026",
+    "text": "Atul Patne, Principal Secretary Textile; Shaila A moved to Women and Child Development.",
+    "source": "S78;S79"
    },
    {
     "date": "2026-07-28",
@@ -6520,10 +6825,10 @@
     "source": "S17"
    },
    {
-    "date": "2026-06-16",
-    "label": "Jun 2026",
-    "text": "Deependra Singh Kushwah, CEO MIDC.",
-    "source": "S19"
+    "date": "2026-07-28",
+    "label": "Jul 2026",
+    "text": "Vikas Pansare (former MSSIDC MD) moved to Director of Tourism.",
+    "source": "S17"
    },
    {
     "date": "2026-06-17",
@@ -6532,13 +6837,25 @@
     "source": "S20"
    },
    {
-    "date": "2026-07-28",
-    "label": "Jul 2026",
-    "text": "Vikas Pansare (former MSSIDC MD) moved to Director of Tourism.",
-    "source": "S17"
+    "date": "2026-06-16",
+    "label": "Jun 2026",
+    "text": "Deependra Singh Kushwah, CEO MIDC.",
+    "source": "S19"
    }
   ],
   "deadlines": [
+   {
+    "date": "2026-12-18",
+    "label": "18 Dec 2026",
+    "text": "Maharashtra legislature winter session in Nagpur scheduled to end.",
+    "source": "S89"
+   },
+   {
+    "date": "2026-12-21",
+    "label": "21 to 30 Dec 2026",
+    "text": "Parliament winter session; watch for MSME and export answers on Maharashtra.",
+    "source": "S87"
+   },
    {
     "date": "2027-03-31",
     "label": "March 2027",
@@ -6553,6 +6870,13 @@
    }
   ],
   "policies": [
+   {
+    "date": "2026-12-04",
+    "label": "4 Dec 2026",
+    "text": "PIB release refers to a Maharashtra State Export Growth Policy 2025 with incentives up to Rs 50 crore for export projects and Rs 100 crore for export parks; not yet matched to a GR.",
+    "source": "S86",
+    "status": "Unverified"
+   },
    {
     "date": "2026-08-24",
     "label": "24 Aug 2026",
@@ -6580,8 +6904,8 @@
    {
     "date": "2026-06-16",
     "label": "16 Jun 2026",
-    "text": "Maharashtra Industrial Development (Amendment) Ordinance 2026; content not analysed.",
-    "status": "Unverified"
+    "text": "Maharashtra Industrial Development (Amendment) Ordinance VII of 2026 raised the Corporation borrowing cap from Rs 75 crore to Rs 6,000 crore; replaced by L.A. Bill XXXVI of 2026 introduced 24 Jun 2026.",
+    "source": "S76;S77"
    },
    {
     "date": "2025-04-01",
@@ -6612,6 +6936,60 @@
     {
      "what": "I12 and I13 verified and expanded",
      "source": "S51;S53"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "summary": "Weekly update: officials and district collectors, SLBC September 2026 credit data, winter session dates and supplementary demands, MIDC Ordinance confirmed, data health fixes.",
+   "changes": [
+    {
+     "what": "P16 Shaila A moved to WCD (Historical); new P21 Atul Patne, Principal Secretary Textile",
+     "source": "S78;S79"
+    },
+    {
+     "what": "P09 Balkawade title updated to Commissioner (Exports and Industries); P04 and P08 re-confirmed and raised to Verified",
+     "source": "S86"
+    },
+    {
+     "what": "P05 and P10 re-confirmed on the new MIDC site; P10 raised to Verified",
+     "source": "S90"
+    },
+    {
+     "what": "District rotation (Pune, Nashik): P22 Jitendra Dudi, P23 Ayush Prasad; plus P24 Ashima Mittal (Mumbai City) and P25 Anmol Sagar (Jalna) from the 3 Dec order",
+     "source": "S80;S81;S82;S83;S84;S85;S91"
+    },
+    {
+     "what": "New metrics M27 MSME credit outstanding and M28 MSME NPA ratio at 30.09.2026; M14 note adds SLBC CD ratio",
+     "source": "S75"
+    },
+    {
+     "what": "M26 MIDC industrial areas resolved to 300 from the new MIDC site (was Unverified 289)",
+     "source": "S90"
+    },
+    {
+     "what": "New money record F12, winter session supplementary demands Rs 91,118.18 cr",
+     "source": "S88;S89"
+    },
+    {
+     "what": "MIDC Amendment Ordinance 2026 feed item verified (borrowing cap Rs 75 cr to Rs 6,000 cr)",
+     "source": "S76;S77"
+    },
+    {
+     "what": "New deadlines: state winter session ends 18 Dec; Parliament winter session 21 to 30 Dec",
+     "source": "S87;S89"
+    },
+    {
+     "what": "Export Growth Policy 2025 mention logged as Unverified; X25 and X09 notes updated",
+     "source": "S86"
+    },
+    {
+     "what": "Opportunity evidence updated for O03, O04, O07 (scores unchanged)",
+     "source": "S75;S86"
+    },
+    {
+     "what": "Data health: S49 and S50 publication dates confirmed (03.04.2025 and 10.02.2026)",
+     "source": "S49;S50"
     }
    ]
   }
@@ -6918,7 +7296,7 @@
    "status": "Verified",
    "as_of": "2025-07-04",
    "source": "S68;S69",
-   "note": "GR text is in Marathi; target figures come from a secondary summary (S69)."
+   "note": "GR text is in Marathi; target figures come from a secondary summary (S69). A PIB release of 04.12.2026 (S86) refers to a \"Maharashtra State Export Growth Policy 2025\"; its relation to this policy is not confirmed."
   },
   {
    "id": "X10",
@@ -7669,9 +8047,9 @@
    "what": "Central government SEZ for gems, jewellery and electronics; Development Commissioner also oversees other SEZs in the region.",
    "msme_use": "Unit approvals; mega common facility centre with GJEPC.",
    "status": "Verified",
-   "as_of": "2024-07-30",
-   "source": "S57",
-   "note": ""
+   "as_of": "2026-12-04",
+   "source": "S57;S86",
+   "note": "Development Commissioner named as Dnyaneshwar Patil in the PIB release of 04.12.2026."
   },
   {
    "id": "X26",
