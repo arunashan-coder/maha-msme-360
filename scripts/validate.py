@@ -74,6 +74,26 @@ for u in d['update_log']:
     for c in u.get('changes', []): need_src(f'update_log {u["date"]}', c.get('source'), required=False)
 txt = json.dumps({k: d[k] for k in ('feeds', 'update_log')}, ensure_ascii=False)
 if '—' in txt or '!' in txt: E.append('feeds/update_log text contains an em dash or exclamation mark')
+names = {x['name'] for x in d['districts']}
+xids = set()
+for x in d.get('export_network', []):
+    w = f'export_network {x.get("id")}'
+    if x['id'] in xids: E.append(f'{w}: duplicate id')
+    xids.add(x['id'])
+    for f in ('name', 'category', 'what', 'status', 'as_of'):
+        if not x.get(f): E.append(f'{w}: missing {f}')
+    if x['status'] not in STAT: E.append(f'{w}: bad status {x["status"]}')
+    if x.get('as_of') and not date_re.match(x['as_of']): E.append(f'{w}: as_of not YYYY-MM-DD')
+    need_src(w, x.get('source'), required=x['status'] not in ('Unverified', 'Unavailable'))
+    if x.get('email') and not re.search(r'[.@](gov|nic)\.in$', x['email']): E.append(f'{w}: only official government emails may be stored')
+    if x.get('phone'): E.append(f'{w}: phone numbers are not stored')
+    if x.get('district') and x['district'] not in names: E.append(f'{w}: unknown district {x["district"]}')
+    for n in x.get('serves') or []:
+        if n not in names: E.append(f'{w}: serves unknown district {n}')
+ra = [x for x in d.get('export_network', []) if x['category'].startswith('DGFT')]
+if ra:
+    cov = [n for x in ra for n in x['serves']]
+    if sorted(cov) != sorted(names): E.append('export_network: DGFT RA jurisdictions must cover each of the 36 districts exactly once')
 for w in W: print('WARN ', w)
 for e in E: print('ERROR', e)
 print(f'validate: {len(E)} errors, {len(W)} warnings')

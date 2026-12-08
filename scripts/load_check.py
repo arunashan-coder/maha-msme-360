@@ -11,7 +11,7 @@ app = re.search(r'<script>\n(.*)\n</script>', html, re.S).group(1)
 if shutil.which('node'):
     p = subprocess.run(['node', '-e', 'new Function(require("fs").readFileSync(0,"utf8"))'], input=app, text=True, capture_output=True)
     if p.returncode: sys.exit('FAIL script syntax: ' + p.stderr[-400:])
-views = ['command', 'changed', 'economy', 'districts', 'compare', 'clusters', 'sector', 'government', 'people', 'network', 'schemes', 'ramp', 'money', 'projects', 'tech', 'credit', 'exports', 'skills', 'associations', 'partners', 'radar', 'planner', 'idealab', 'briefs', 'library', 'quality']
+views = ['command', 'changed', 'economy', 'districts', 'compare', 'clusters', 'sector', 'government', 'people', 'network', 'schemes', 'ramp', 'money', 'projects', 'tech', 'credit', 'exports', 'exportnet', 'skills', 'associations', 'partners', 'radar', 'planner', 'idealab', 'briefs', 'library', 'quality']
 try:
     from playwright.sync_api import sync_playwright
 except Exception:

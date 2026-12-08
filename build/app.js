@@ -184,6 +184,7 @@ function entities() {
   D.money.forEach(m => E.push({ key: 'money:' + m.id, type: 'Budget / funds', label: m.name, sub: m.fy, text: Object.values(m).join(' ') }));
   D.opportunities.forEach(o => E.push({ key: 'opp:' + o.id, type: 'Opportunity', label: o.name, sub: o.type, text: Object.values(o).join(' ') }));
   D.associations.forEach(a => E.push({ key: 'assoc:' + a.id, type: 'Association', label: a.name, sub: a.coverage, text: Object.values(a).join(' ') }));
+  (D.export_network || []).forEach(x => E.push({ key: 'xnet:' + x.id, type: 'Export facilitation', label: x.name, sub: x.category + ' · ' + x.city, text: Object.values(x).flat().join(' ') }));
   D.metrics.forEach(m => E.push({ key: 'metric:' + m.id, type: 'Indicator', label: m.label, sub: m.period, text: Object.values(m).join(' ') }));
   D.sources.forEach(s => E.push({ key: 'source:' + s.id, type: 'Source document', label: s.title, sub: s.org, text: Object.values(s).join(' ') }));
   return E;
@@ -232,6 +233,7 @@ function openEntity(key) {
   if (type === 'district') return openDistrict(DIST[id].name);
   if (type === 'source') return openSource(id);
   if (type === 'opp') return openOpp(id);
+  if (type === 'xnet') return openXnet(id);
   if (type === 'estate') { const e = D.estates.find(x => x.id === id); return openDrawer(`<div class="crumb">Industrial estate · ${esc(e.division)} › ${esc(e.district)}</div><h2>${star(key)} ${esc(e.name)}</h2>`, `<p>${esc(e.specialisation)}</p><dl class="dl"><dt>Status</dt><dd>${chip(e.status)}</dd><dt>Industrial units</dt><dd><span class="na">Data unavailable</span> — held by ${esc(e.units_authority)}</dd><dt>Anchor companies</dt><dd><span class="na">Not researched</span></dd><dt>MIDC officer</dt><dd><span class="na">Not verified</span></dd><dt>Source</dt><dd>${srcLinks(e.source)}</dd></dl><p class="tiny">${esc(e.note)}</p><p><a href="#" data-open="district:${distByName(e.district).id}">Open ${esc(e.district)} district profile →</a></p>`); }
   const coll = { scheme: merged('schemes'), person: merged('people'), inst: D.institutions, project: merged('projects'), money: D.money, assoc: D.associations, metric: D.metrics }[type];
   const r = coll && coll.find(x => x.id === id); if (!r) return;
@@ -281,7 +283,7 @@ const NAV = [
   ['Overview', [['command', '◉', 'Executive Command Centre'], ['changed', '↻', 'What Has Changed'], ['economy', '₹', 'Maharashtra Economic Profile']]],
   ['Geography', [['districts', '⌖', 'District Explorer'], ['compare', '⇆', 'District Comparison'], ['clusters', '▦', 'Industrial Cluster Explorer'], ['sector', '◫', 'Sector Intelligence']]],
   ['Government', [['government', '⌂', 'Government Machinery'], ['people', '☺', 'People Intelligence'], ['network', '⋈', 'Relationship Explorer'], ['schemes', '☰', 'Schemes and Subsidies'], ['ramp', 'R', 'RAMP Intelligence'], ['money', '⇢', 'Follow the Money'], ['projects', '▣', 'Projects and Tenders']]],
-  ['Economy', [['tech', '⌨', 'Technology and AI'], ['credit', '%', 'Credit and Finance'], ['exports', '✈', 'Export and Logistics'], ['skills', '✎', 'Skills and Employment']]],
+  ['Economy', [['tech', '⌨', 'Technology and AI'], ['credit', '%', 'Credit and Finance'], ['exports', '✈', 'Export and Logistics'], ['exportnet', '⚓', 'Export Facilitation Network'], ['skills', '✎', 'Skills and Employment']]],
   ['Network', [['associations', '⚑', 'Associations and Institutions'], ['partners', '⚙', 'Consultants and Partners']]],
   ['Action', [['radar', '★', 'Opportunity Radar'], ['planner', '✓', 'My Engagement Planner'], ['idealab', '✦', 'Idea Lab'], ['briefs', '▤', 'Deliverables & 90-day Plan']]],
   ['Data', [['library', '⎘', 'Research Library'], ['quality', '◔', 'Data Quality Centre']]],
@@ -412,6 +414,7 @@ function openDistrict(name) {
   <h3>Analyst assessment</h3><div class="small"><b>Observed strengths</b><ul class="clean">${strengths.map(s => `<li>${esc(s)}</li>`).join('') || '<li class="muted">Insufficient data to state strengths with confidence.</li>'}</ul>
   <b>Opportunities linked to this district</b><ul class="clean">${opps.map(o => `<li><a href="#" data-open="opp:${o.id}">${esc(o.name)}</a></li>`).join('') || '<li class="muted">None proposed as pilot yet.</li>'}</ul>
   <b>Recommended first approach</b><p>${d.udyam_dec2023.total > 100000 ? 'Engage through the District Industries Centre and the main estate association; anchor on a verified local problem (exports, credit or digital adoption) before proposing technology.' : 'Smaller base: approach through the District Industries Centre and the RAMP Business Facilitation Centre; ODOP products are the natural entry point.'} <span class="chip st-Analyst">✎ Analyst</span></p></div>
+  ${xnetDistrictBlock(d.name)}
   <h3>Not available in this release</h3><table>${Object.entries(d.unavailable).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="small muted">Held by: ${esc(v)}</td></tr>`).join('')}</table>
   <h3>Officials</h3><p class="small">Collector, ZP CEO, GM-DIC, Lead District Manager, NABARD DDM and District Skill Development Officer: <span class="na">names not verified</span>. Posts change frequently; check the Collectorate website and latest GAD orders before outreach.</p>
   ${crmQuickAdd('district:' + d.id, d.name + ' district')}`;
@@ -594,8 +597,59 @@ V.exports = () => page('exports', 'Merchandise exports from Maharashtra, export 
   <div class="grid g2"><div class="card"><h2>Maharashtra merchandise exports (US$ bn)</h2>${columns(['FY2022-23', 'FY2023-24', 'FY2024-25'], [72.44, 67.20, 65.91], { valueFmt: v => '$' + v.toFixed(1) + ' bn', label: 'Exports USD' })}<div class="tiny">Share of India: 16% → 15% → 15%. ${chip('Verified')} ${srcLinks('S09')}</div></div>
   <div class="card"><h2>Exports in rupees (₹ lakh crore)</h2>${columns(['2021-22', '2022-23', '2023-24', '2024-25', '25-26 H1*'], [5.4508, 5.8144, 5.5640, 5.5727, 1.4428], { valueFmt: v => '₹' + v.toFixed(2) + ' L cr', label: 'Exports INR', note: [{}, {}, {}, {}, { t: 'April–September 2025 only. Note: this half-year figure looks low against prior full years — verify with DGCI&S before use.', c: 'var(--seq-2)' }] })}<div class="tiny">*Partial year. ${chip('Verified')} ${srcLinks('S10')}</div></div></div>
   <div class="card" style="margin-top:12px"><h2>Where Maharashtra stands</h2><ul class="clean small"><li>Second to Gujarat in total exports (Gujarat ₹9.83 lakh cr, 26.6% of India in FY25). ${srcLinks('S31')}</li><li>Tamil Nadu (US$52.1 bn) and Telangana (+36% to US$19.1 bn) are gaining share. ${srcLinks('S29;S30')}</li><li>Every district has export-hub products identified, and District Export Promotion Committees exist. ${srcLinks('S45')}</li><li>RAMP reverse buyer–seller meets: 171 buyers, 3,461 meetings, 1,527 export-ready MSMEs. ${srcLinks('S05')}</li></ul>
+  <p class="small"><a href="#exportnet"><b>Export Facilitation Network →</b></a> which government office serves each district: MSME field offices, DGFT, DEPCs, India Post export centres, councils, inspection, finance and agri-export facilities.</p>
   <h3>Logistics infrastructure — not re-verified in this release</h3><p class="small muted">JNPA, Mumbai Port, Vadhavan Port, MIHAN, air cargo, Samruddhi Mahamarg, the Western DFC, ULIP, PM Gati Shakti, ICEGATE and Port Community Systems are all relevant, but no current figures were verified for this release. Treat throughput and capacity numbers in the earlier report as historical.</p></div>
   <div class="card" style="margin-top:12px"><h2>Districts with export products but small scaled-firm bases</h2><p class="small muted">These districts have several export-hub products but few small/medium firms — a proxy for "export potential without export capacity" (needs documentation, compliance and logistics support). <span class="chip st-Analyst">✎ Analyst</span></p>${hbar(D.districts.filter(d => d.odop.length >= 4).sort((a, b) => (a.udyam_dec2023.small + a.udyam_dec2023.medium) - (b.udyam_dec2023.small + b.udyam_dec2023.medium)).slice(0, 10).map(d => ({ k: d.name, v: d.udyam_dec2023.small + d.udyam_dec2023.medium, t: d.odop.length + ' export-hub products' })), { label: 'Small+medium firms in product-rich districts' })}</div>`);
+
+/* --- export facilitation network --- */
+const XN = D.export_network || [];
+const XCATS = [...new Set(XN.map(x => x.category))];
+const RA_COL = { X04: 'var(--series-1)', X05: 'var(--series-2)', X06: 'var(--series-3)' };
+function xnServes(x, dn) { return x.serves && x.serves.includes(dn); }
+function xnFor(dn) { return { ra: XN.find(x => x.category.startsWith('DGFT') && xnServes(x, dn)), here: XN.filter(x => x.district === dn), statewide: XN.filter(x => x.serves && x.serves.length === 36 && x.district !== dn) }; }
+function xnRow(x) { return `<li><a href="#" data-open="xnet:${x.id}">${esc(x.name)}</a> <span class="tiny">${esc(x.category)}${x.city ? ' · ' + esc(x.city) : ''}</span> ${chip(x.status)}</li>`; }
+function xnetDistrictBlock(dn) {
+  if (!XN.length) return '';
+  const f = xnFor(dn);
+  return `<h3>Export support for this district</h3><dl class="dl"><dt>DGFT office</dt><dd>${f.ra ? `<a href="#" data-open="xnet:${f.ra.id}">${esc(f.ra.name)}</a> ${chip(f.ra.status)}` : '<span class="na">Not mapped</span>'}</dd><dt>District Export Promotion Committee</dt><dd>Chaired by the Collector; prepares the District Export Action Plan ${srcLinks('S70')}</dd><dt>Offices located in the district</dt><dd>${f.here.length ? '<ul class="clean">' + f.here.map(xnRow).join('') + '</ul>' : '<span class="muted">None in the network list. Statewide bodies below still serve the district.</span>'}</dd></dl><p class="small"><a href="#exportnet">Open the Export Facilitation Network →</a></p>`;
+}
+function openXnet(id) {
+  const x = XN.find(r => r.id === id); if (!x) return;
+  const servesTxt = !x.serves || !x.serves.length ? '<span class="na">Not published</span>' : x.serves.length === 36 ? 'All 36 districts' : x.serves.map(n => `<a href="#" data-open="district:${distByName(n).id}">${esc(n)}</a>`).join(', ');
+  openDrawer(`<div class="crumb">Export facilitation · ${esc(x.category)}</div><h2>${star('xnet:' + x.id)} ${esc(x.name)}</h2>`, `<p>${esc(x.what)}</p><dl class="dl"><dt>How an MSME uses it</dt><dd>${esc(x.msme_use)}</dd><dt>Run by</dt><dd>${esc(x.owner)}</dd><dt>Address</dt><dd>${x.address && !/^Not /.test(x.address) ? esc(x.address) : '<span class="na">' + esc(x.address || 'Not captured') + '</span>'}</dd><dt>Official email</dt><dd>${x.email ? esc(x.email) : '<span class="na">Not stored</span>'}</dd><dt>Districts served</dt><dd>${servesTxt}</dd><dt>As of</dt><dd>${esc(x.as_of)}</dd><dt>Status</dt><dd>${chip(x.status)} ${srcLinks(x.source)}</dd></dl>${x.note ? `<div class="note small">${esc(x.note)}</div>` : ''}<p class="tiny">No phone numbers are stored. Confirm addresses on the official site before visiting.</p>${crmQuickAdd('xnet:' + x.id, x.name)}`);
+  bindQuickAdd();
+}
+function xnMap() {
+  let s = `<svg class="map" viewBox="0 0 ${MAP.W} ${MAP.H.toFixed(0)}" width="100%" role="img" aria-label="Maharashtra districts by DGFT Regional Authority">`;
+  MAP.paths.forEach(p => { const dn = p.name === 'Mumbai' ? 'Mumbai City' : (distByName(p.name) || {}).name; const f = dn ? xnFor(dn) : null; const ra = f && f.ra; const nm = p.name === 'Mumbai' ? 'Mumbai City + Mumbai Suburban' : dn || p.name; const here = f ? (p.name === 'Mumbai' ? XN.filter(x => ['Mumbai City', 'Mumbai Suburban'].includes(x.district)).length : f.here.length) : 0; s += `<path d="${p.d}" fill="${ra ? RA_COL[ra.id] : 'var(--nodata)'}" fill-opacity="0.55" data-map="${esc(p.name)}" data-tip="<b>${esc(nm)}</b><br>DGFT: ${esc(ra ? ra.city : 'not mapped')}<br>Listed offices located here: ${here}"/>`; });
+  MAP.paths.forEach(p => { if (p.name !== 'Mumbai') s += `<text x="${p.cx}" y="${p.cy}" text-anchor="middle" style="font-size:8.5px;pointer-events:none;fill:var(--text-primary);stroke:var(--surface-1);stroke-width:2.2px;paint-order:stroke;stroke-linejoin:round">${esc((distByName(p.name) || {}).name || p.name).replace('Chhatrapati Sambhajinagar', 'Chh. Sambhajinagar')}</text>`; });
+  s += '</svg>';
+  const leg = '<div class="legend">' + ['X04', 'X05', 'X06'].map(id => { const r = XN.find(x => x.id === id); return r ? `<span style="--c:${RA_COL[id]}">DGFT ${esc(r.city)} (${r.serves.length} districts)</span>` : ''; }).join('') + '</div>';
+  return `<div class="mapwrap">${s}</div>${leg}<div class="tiny">Jurisdiction from HBP 2023 Appendix 1A ${srcLinks('S55;S54')}. Hover a district for the number of listed offices located there; click to open its profile.</div>`;
+}
+function xnTable(cat, dn) {
+  const rows = XN.filter(x => (!cat || x.category === cat) && (!dn || x.district === dn || xnServes(x, dn)));
+  return table('xnet', [{ h: 'Office or mechanism', v: r => r.name }, { h: 'Type', v: r => r.category }, { h: 'Location', v: r => r.city }, { h: 'What it does', v: r => r.what }, { h: 'Serves', v: r => !r.serves || !r.serves.length ? 'Not published' : r.serves.length === 36 ? 'All districts' : r.serves.length + ' districts' }, { h: 'Status', v: r => r.status, html: r => chip(r.status) }, { h: 'Source', v: r => r.source, html: r => srcLinks(r.source) }], rows, { onRow: r => openXnet(r.id) });
+}
+V.exportnet = () => {
+  if (!XN.length) return page('exportnet', 'No export facilitation records in this dataset.', '');
+  const verified = XN.filter(x => x.status === 'Verified').length;
+  return page('exportnet', 'Government and public-sector bodies that help an MSME export: where they are, which districts they serve and what they do. Every record carries a status and source; phone numbers are not stored and only official government emails are shown.', `
+  <div class="grid g4"><div class="card kpi"><div class="l">Offices and mechanisms listed</div><div class="v">${XN.length}</div><div class="m">${verified} verified · ${XCATS.length} types</div></div>
+  <div class="card kpi"><div class="l">MSME Export Facilitation Centres (India)</div><div class="v">65</div><div class="m">${chip('Verified')} in Ministry field offices · ${srcLinks('S49')}</div></div>
+  <div class="card kpi"><div class="l">India Post export centres</div><div class="v">69</div><div class="m">${chip('Verified')} Maharashtra and Goa circle, Jan 2024 · ${srcLinks('S56')}</div></div>
+  <div class="card kpi"><div class="l">MSAMB export facility centres</div><div class="v">44</div><div class="m">${chip('Verified')} ${srcLinks('S64')}</div></div></div>
+  <div class="grid g2" style="margin-top:12px"><div class="card"><h2>Which DGFT office serves each district</h2>${xnMap()}</div>
+  <div class="card"><h2>Find support for a district</h2><select id="xnD"><option value="">Choose a district…</option>${D.districts.map(d => `<option>${esc(d.name)}</option>`).join('')}</select><div id="xnDOut" style="margin-top:8px"><p class="muted small">Pick a district to see its DGFT office, the offices located there and the statewide bodies that serve it.</p></div></div></div>
+  <div class="card" style="margin-top:12px"><h2>All offices and mechanisms</h2><div class="bar-row"><select id="xnC"><option value="">All types</option>${XCATS.map(c => `<option>${esc(c)}</option>`).join('')}</select>${expBtns('xnet')}</div><div id="xnT">${xnTable('', '')}</div></div>
+  <div class="grid g2" style="margin-top:12px"><div class="card"><h2>How an MSME uses this network</h2><ol class="small"><li>Register: IEC with DGFT, then RCMC with the relevant export promotion council or APEDA/Spices Board.</li><li>Learn and plan: MSME-DFO export programmes, the MCCIA-NABARD centre for agri-food, the district committee for local bottlenecks.</li><li>Certify: Export Inspection Agency for notified products and certificates of origin; MSAMB treatment for fruit.</li><li>Ship small: India Post export centres for parcels.</li><li>Get paid safely: ECGC cover; Exim Bank and banks for export credit.</li></ol><span class="chip st-Analyst">✎ Analyst</span></div>
+  <div class="card"><h2>Gaps in this release</h2><ul class="clean small"><li>The Ministry has not published which Maharashtra field office hosts an EFC.</li><li>Office-by-office lists of the 69 India Post export centres and 44 MSAMB centres were not extracted.</li><li>Texprocil, SRTEPC and Pharmexcil addresses not confirmed on official pages.</li><li>Customs trade facilitation, ICDs/CFSs, FIEO western region, MSME Technology Centres and MSE-CDP common facility centres were not yet checked.</li><li>DEPC chairs and member secretaries by district not collected.</li></ul></div></div>`);
+};
+V.exportnet.after = () => {
+  $('#xnC').onchange = e => $('#xnT').innerHTML = xnTable(e.target.value, '');
+  $('#xnD').onchange = e => { const dn = e.target.value; if (!dn) return; const f = xnFor(dn); $('#xnDOut').innerHTML = `<p><b>${esc(dn)}</b> · <a href="#" data-open="district:${distByName(dn).id}">district profile</a></p><b class="small">DGFT office</b><ul class="clean">${f.ra ? xnRow(f.ra) : '<li class="na">Not mapped</li>'}</ul><b class="small">Located in the district</b><ul class="clean">${f.here.map(xnRow).join('') || '<li class="muted small">None in the list</li>'}</ul><b class="small">Statewide bodies that also serve it (${f.statewide.length})</b><ul class="clean">${f.statewide.map(xnRow).join('')}</ul>`; };
+  bindMap($('#main'), n => openDistrict(n));
+};
 
 /* --- skills --- */
 V.skills = () => page('skills', 'Skilling and employment evidence. District skill-gap studies, ITI capacity and placement outcomes were not retrieved; RAMP provides the only programme-level numbers found.', `

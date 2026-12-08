@@ -30,6 +30,8 @@ Runs every Monday morning (IST) as an unattended scheduled task. The owner, Arun
 
 **G. Credit, exports and skills.** SLBC quarterly agenda (state and district credit-deposit ratios, MSME advances), DGCI&S export releases, RAMP skilling numbers.
 
+**G2. Export facilitation network (`export_network`, SC21, SC22).** Check for: new or moved DGFT Regional Authority offices and any change to Appendix 1A jurisdiction (the 36 districts must stay covered exactly once); Ministry of MSME statements on Export Facilitation Centres (count, and whether a Maharashtra office is named as host); updated India Post Dak Ghar Niryat Kendra counts for the Maharashtra circle; changes to EPC, APEDA, EIA, ECGC and Exim Bank offices in Maharashtra; SEZ state-wise table (notified and operational); MSAMB export facility centres and treatment facilities; Maharashtra Export Promotion Policy amendments or a successor policy. Each week also try to close one item from the Gaps card on the Export Facilitation Network page (EFC host offices, India Post and MSAMB centre lists, Texprocil/SRTEPC/Pharmexcil addresses, customs and ICD/CFS facilities, FIEO western region, MSME Technology Centres, DEPC chairs). Update `as_of` on any record you re-confirm. Never add phone numbers; emails only on gov.in or nic.in.
+
 **H. Opportunity radar.** If this week's evidence changes the need, funding or timing of an opportunity, update its `params` and `evidence` and say why in `update_log`. Add a new opportunity only when it rests on a verified problem; tag it as an analyst concept.
 
 **I. Data health (first Monday of each month only).** Run every source URL check you can (spot-check at least 10), look for Disputed items that can now be resolved, and list remaining gaps in the digest.

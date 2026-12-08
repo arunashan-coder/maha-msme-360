@@ -27,5 +27,7 @@ for k in ('schemes', 'money', 'projects', 'sources'):
         for c in r:
             if c not in cols: cols.append(c)
     wcsv(k, d[k], cols)
+if d.get('export_network'):
+    wcsv('export_network', d['export_network'], ['id', 'name', 'category', 'owner', 'city', 'district', 'address', 'email', 'serves', 'what', 'msme_use', 'status', 'as_of', 'source', 'note'])
 wcsv('opportunities', d['opportunities'], ['id', 'name', 'type', 'department', 'capability', 'pilot_district', 'first_contact', 'confidence', 'evidence'])
 print('built index.html (%d bytes) and CSVs' % len(html.encode('utf-8')))
