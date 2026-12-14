@@ -880,6 +880,60 @@
    "type": "News",
    "published": "2026-12-11",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S98",
+   "title": "Thane District Collectorate: Collector Office page",
+   "org": "Collector Office, Thane",
+   "url": "https://thane.nic.in/divisions/collector-office/",
+   "type": "State government",
+   "published": "2026-12-14",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S99",
+   "title": "ThePrint (PTI): Panchal takes over as new Thane collector (31.07.2025)",
+   "org": "PTI",
+   "url": "https://theprint.in/india/panchal-takes-over-as-new-thane-collector/2709240",
+   "type": "News",
+   "published": "2025-07-31",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S100",
+   "title": "Free Press Journal: Thane Collector warns of criminal action over irregularities in voter list revision drive (17.07.2026)",
+   "org": "Free Press Journal",
+   "url": "https://freepressjournal.in/mumbai/thane-collector-warns-of-criminal-action-over-irregularities-as-bhiwandi-hosts-review-of-special-voter-list-revision-drive",
+   "type": "News",
+   "published": "2026-07-17",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S101",
+   "title": "Lokmat Times: Maharashtra Govt transfers 25 IAS officers ahead of Census work (03.04.2026)",
+   "org": "Lokmat Times",
+   "url": "https://www.lokmattimes.com/maharashtra/maharashtra-govt-transfers-25-ias-officers-ahead-of-census-work-a517",
+   "type": "News",
+   "published": "2026-04-03",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S102",
+   "title": "Indian Masterminds: Kolhapur Collector Vijay Rathod rooftop solar Green Vision (22.11.2026)",
+   "org": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/kolhapur-collector-vijay-rathod-rooftop-solar-green-vision-252479/",
+   "type": "News",
+   "published": "2026-11-22",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S103",
+   "title": "Free Press Journal: Jalna Investment Summit seals 79 MoUs worth Rs 1,765 crore (07.12.2026)",
+   "org": "Free Press Journal",
+   "url": "https://freepressjournal.in/pune/jalna-investment-summit-seals-79-mous-worth-1765-crore",
+   "type": "News",
+   "published": "2026-12-07",
+   "retrieved": "2026-12-14"
   }
  ],
  "metrics": [
@@ -3872,6 +3926,34 @@
    "source": "S93;S95;S96",
    "status": "Corroborated",
    "note": "Earlier Collector, Chandrapur. Spelled Vinay Gauda in S95. Latest dated report seen is July 2026 (S96); no December 2026 confirmation or official page found. District rotation check, Dec 2026.",
+   "email": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P28",
+   "name": "Shrikrishna Panchal",
+   "designation": "District Collector, Thane (took charge 31.07.2025); IAS 2016",
+   "kind": "Bureaucrat",
+   "affiliation": "IAS",
+   "level": "District",
+   "phone": null,
+   "source": "S98;S99;S100",
+   "status": "Verified",
+   "note": "Named as Collector and District Magistrate (Dr. Shrikrishna Panchal) on the Thane Collectorate page (retrieved 14.12.2026). Full name Dr Shrikrishnanath B Panchal in S99. Latest dated news seen July 2026 (S100). District rotation check, Dec 2026.",
+   "email": "collector.thane@maharashtra.gov.in",
+   "email_note": "Collector office address as published on thane.nic.in (S98)"
+  },
+  {
+   "id": "P29",
+   "name": "Vijay Rathod",
+   "designation": "District Collector, Kolhapur (transfer reported 02.04.2026); IAS 2014",
+   "kind": "Bureaucrat",
+   "affiliation": "IAS",
+   "level": "District",
+   "phone": null,
+   "source": "S101;S102",
+   "status": "Corroborated",
+   "note": "Dr Vijay Rathod. Appointed in the 02.04.2026 transfers (S101); named as Kolhapur Collector, IAS 2014, on 22.11.2026 (S102). No official page found. District rotation check, Dec 2026.",
    "email": null,
    "email_note": "Not collected - use official department channels"
   }
@@ -6869,6 +6951,12 @@
     "source": "S86"
    },
    {
+    "date": "2026-12-06",
+    "label": "6 Dec 2026",
+    "text": "Jalna District Investment Conference 2026, organised by the District Industries Centre: investment agreements worth Rs 1,765 crore signed (79 MoUs per the headline); Rs 58 crore sanctioned for Jalna MIDC roads.",
+    "source": "S103"
+   },
+   {
     "date": "2026-12-07",
     "label": "7 Dec 2026",
     "text": "Legislature winter session opened in Nagpur; the CM tabled Rs 91,118.18 cr of supplementary demands for 2026-27. No industry line reported so far.",
@@ -7104,6 +7192,24 @@
     {
      "what": "X04 DGFT Regional Authority Mumbai address re-confirmed; raised to Verified, as_of 24 Aug 2026",
      "source": "S53"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "summary": "Same-day rerun: Thane and Kolhapur collectors added to the district rotation; Jalna district investment conference recorded.",
+   "changes": [
+    {
+     "what": "District rotation: new P28 Shrikrishna Panchal, Collector Thane (Verified, official Collectorate page)",
+     "source": "S98;S99;S100"
+    },
+    {
+     "what": "District rotation: new P29 Vijay Rathod, Collector Kolhapur (Corroborated, two dated reports)",
+     "source": "S101;S102"
+    },
+    {
+     "what": "New development item: Jalna District Investment Conference, 6 Dec 2026, Rs 1,765 crore of agreements",
+     "source": "S103"
     }
    ]
   }
