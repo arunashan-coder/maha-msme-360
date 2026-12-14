@@ -5,7 +5,7 @@
   "research_cutoff": "2026-12-06",
   "built": "2026-12-06",
   "note": "Researched dataset. Values carry status, period and source. Missing values are null, never zero. This JSON is the source of truth; public/index.html is rebuilt from it by scripts/build.py.",
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-14"
  },
  "sources": [
   {
@@ -826,19 +826,73 @@
    "type": "News",
    "published": "2025-10-08",
    "retrieved": "2026-12-08"
+  },
+  {
+   "id": "S92",
+   "title": "PIB (Ministry of MSME, Rajya Sabha written reply): Over 7.83 crore enterprises registered on Udyam Registration Portal; state-wise Annexure-I to 28.02.2026 (30.03.2026)",
+   "org": "Press Information Bureau",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2246892",
+   "type": "Central government",
+   "published": "2026-03-30",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S93",
+   "title": "ThePrint (PTI): Maharashtra govt transfers 25 IAS officers (02.04.2026)",
+   "org": "PTI",
+   "url": "https://theprint.in/india/maharashtra-govt-transfers-25-ias-officers/2895557/",
+   "type": "News",
+   "published": "2026-04-02",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S94",
+   "title": "Nagpur District Collectorate: Collector Office page",
+   "org": "Collector Office, Nagpur",
+   "url": "https://nagpur.gov.in/divisions/collector-office/",
+   "type": "State government",
+   "published": "2026-12-14",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S95",
+   "title": "Free Press Journal: Vinay Gauda is Chhatrapati Sambhajinagar's new Collector (03.04.2026)",
+   "org": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/pune/vinay-gauda-is-chhatrapati-sambhajinagars-new-collector-amol-yedge-municipal-commissioner-minnu-pm-zilla-parishad-ceo",
+   "type": "News",
+   "published": "2026-04-03",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S96",
+   "title": "Free Press Journal: Chhatrapati Sambhajinagar Collector Vinay Gowda GC assures industry of quarterly dialogue (12.07.2026)",
+   "org": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/pune/chhatrapati-sambhajinagar-collector-vinay-gowda-gc-assures-industry-of-quarterly-dialogue",
+   "type": "News",
+   "published": "2026-07-12",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S97",
+   "title": "UNI: Maharashtra Assembly clears Rs 91,118 crore supplementary demands (11.12.2026)",
+   "org": "UNI",
+   "url": "https://www.uniindia.com/west-india/assembly-maha-opposition/273601",
+   "type": "News",
+   "published": "2026-12-11",
+   "retrieved": "2026-12-14"
   }
  ],
  "metrics": [
   {
    "id": "M01",
    "label": "Udyam + UAP registrations (cumulative)",
-   "value": 9429751,
+   "value": 10144478,
    "unit": "enterprises",
-   "period": "01.07.2020-30.11.2025",
+   "period": "01.07.2020-28.02.2026",
    "definition": "Udyam Registration Portal + Udyam Assist Platform; cumulative, includes informal micro units on UAP",
    "status": "Verified",
-   "source": "S01",
-   "note": "Sum of year columns in Annexure-I (2025-26 = Apr-Nov only)."
+   "source": "S92",
+   "note": "Annexure-I total for Maharashtra, Rajya Sabha reply released by PIB on 30.03.2026. Earlier value 94,29,751 to 30.11.2025 (S01); year-wise table below still runs to Nov 2025."
   },
   {
    "id": "M02",
@@ -898,13 +952,13 @@
   {
    "id": "M07",
    "label": "Maharashtra share of India Udyam + UAP",
-   "value": 13.05,
+   "value": 12.96,
    "unit": "%",
-   "period": "30.11.2025",
-   "definition": "Computed: 94,29,751 / 7,22,32,207",
+   "period": "28.02.2026",
+   "definition": "Computed: 1,01,44,478 / 7,83,02,882",
    "status": "Estimated",
-   "source": "S01",
-   "note": "IBEF reports 12.95% at 27.02.2026 (S32)."
+   "source": "S92",
+   "note": "Earlier 13.05% at 30.11.2025 (S01). IBEF reports 12.95% at 27.02.2026 (S32)."
   },
   {
    "id": "M08",
@@ -3604,9 +3658,9 @@
    "kind": "Bureaucrat",
    "affiliation": "IAS",
    "level": "State",
-   "source": "S44",
-   "status": "Unverified",
-   "note": "Single secondary source.",
+   "source": "S44;S93",
+   "status": "Corroborated",
+   "note": "Posted from Collector, Latur by the transfer order reported by PTI on 02.04.2026 (S93); second credible report alongside S44.",
    "email": null,
    "phone": null,
    "email_note": "Not collected - use official department channels"
@@ -3791,6 +3845,34 @@
    "note": "Earlier Commissioner, Bhiwandi-Nizampur City Municipal Corporation.",
    "email": null,
    "phone": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P26",
+   "name": "Kumar Ashirwad",
+   "designation": "District Collector, Nagpur (transfer reported 02.04.2026)",
+   "kind": "Bureaucrat",
+   "affiliation": "IAS",
+   "level": "District",
+   "phone": null,
+   "source": "S93;S94",
+   "status": "Verified",
+   "note": "Named as Collector and District Magistrate on the Nagpur Collectorate page (retrieved 14.12.2026). Earlier Collector, Solapur. District rotation check, Dec 2026.",
+   "email": "collector.nagpur@maharashtra.gov.in",
+   "email_note": "Collector office address as published on nagpur.gov.in (S94)"
+  },
+  {
+   "id": "P27",
+   "name": "Vinay Gowda G C",
+   "designation": "District Collector, Chhatrapati Sambhajinagar (transfer reported 02.04.2026); IAS 2015",
+   "kind": "Bureaucrat",
+   "affiliation": "IAS",
+   "level": "District",
+   "phone": null,
+   "source": "S93;S95;S96",
+   "status": "Corroborated",
+   "note": "Earlier Collector, Chandrapur. Spelled Vinay Gauda in S95. Latest dated report seen is July 2026 (S96); no December 2026 confirmation or official page found. District rotation check, Dec 2026.",
+   "email": null,
    "email_note": "Not collected - use official department channels"
   }
  ],
@@ -6007,10 +6089,10 @@
    "scheme": "-",
    "fy": "2026-27 (winter session batch)",
    "unit": "Rs crore",
-   "source": "S88;S89",
+   "source": "S88;S89;S97",
    "status": "Corroborated",
-   "note": "total_outlay holds the amount sought in this batch, not expenditure. Monsoon session batch was Rs 97,706.40 cr (S88). Department-wise split not yet seen; no Industries or MSME line reported.",
-   "verified": "2026-12-08",
+   "note": "total_outlay holds the amount sought in this batch, not expenditure. Monsoon session batch was Rs 97,706.40 cr (S88). Department-wise split not yet seen; no Industries or MSME line reported. Passed by the Legislative Assembly by voice vote on 11.12.2026 (S97).",
+   "verified": "2026-12-14",
    "total_outlay": 91118.18,
    "budget_estimate": null,
    "revised_estimate": null,
@@ -6791,6 +6873,12 @@
     "label": "7 Dec 2026",
     "text": "Legislature winter session opened in Nagpur; the CM tabled Rs 91,118.18 cr of supplementary demands for 2026-27. No industry line reported so far.",
     "source": "S88;S89"
+   },
+   {
+    "date": "2026-12-11",
+    "label": "11 Dec 2026",
+    "text": "Legislative Assembly passed the Rs 91,118.18 cr supplementary demands for 2026-27 by voice vote; no industry or MSME line reported.",
+    "source": "S97"
    }
   ],
   "appointments": [
@@ -6992,6 +7080,32 @@
      "source": "S49;S50"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "summary": "Weekly update: district rotation (Nagpur, Chhatrapati Sambhajinagar), newer Udyam count to Feb 2026, Joint CEO MIDC corroborated, supplementary demands passed, DGFT Mumbai address re-confirmed.",
+   "changes": [
+    {
+     "what": "M01 Udyam + UAP registrations updated to 1,01,44,478 (to 28.02.2026); M07 share recomputed to 12.96%",
+     "source": "S92"
+    },
+    {
+     "what": "District rotation: new P26 Kumar Ashirwad, Collector Nagpur (Verified) and P27 Vinay Gowda G C, Collector Chhatrapati Sambhajinagar (Corroborated)",
+     "source": "S93;S94;S95;S96"
+    },
+    {
+     "what": "P12 Varsha Thakur Ghuge, Joint CEO MIDC, raised from Unverified to Corroborated by a PTI report",
+     "source": "S93"
+    },
+    {
+     "what": "F12 note: supplementary demands passed by the Assembly on 11 Dec 2026; new development item",
+     "source": "S97"
+    },
+    {
+     "what": "X04 DGFT Regional Authority Mumbai address re-confirmed; raised to Verified, as_of 24 Aug 2026",
+     "source": "S53"
+    }
+   ]
   }
  ],
  "export_network": [
@@ -7068,10 +7182,10 @@
    ],
    "what": "Issues and amends IEC-linked authorisations (Advance Authorisation, EPCG), handles export incentive and policy queries, and anchors Districts as Export Hubs work for its districts.",
    "msme_use": "IEC, EPCG and Advance Authorisation help; grievance escalation; DEPC meetings.",
-   "status": "Corroborated",
-   "as_of": "2023-04-01",
-   "source": "S55",
-   "note": "Jurisdiction: Maharashtra except areas under RA Pune and RA Nagpur, plus Daman and Dadra and Nagar Haveli. District list derived as the remainder."
+   "status": "Verified",
+   "as_of": "2026-08-24",
+   "source": "S55;S53",
+   "note": "Jurisdiction: Maharashtra except areas under RA Pune and RA Nagpur, plus Daman and Dadra and Nagar Haveli. District list derived as the remainder. Address confirmed by DGFT Office Order 21/2026 of 24.08.2026 (S53), which gives Nishtha Bhawan, 48 Sir Vithal Das Marg, Mumbai 400020."
   },
   {
    "id": "X05",

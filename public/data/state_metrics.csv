@@ -1,11 +1,11 @@
 id,label,value,unit,period,definition,status,source,note
-M01,Udyam + UAP registrations (cumulative),9429751,enterprises,01.07.2020-30.11.2025,"Udyam Registration Portal + Udyam Assist Platform; cumulative, includes informal micro units on UAP",Verified,S01,Sum of year columns in Annexure-I (2025-26 = Apr-Nov only).
+M01,Udyam + UAP registrations (cumulative),10144478,enterprises,01.07.2020-28.02.2026,"Udyam Registration Portal + Udyam Assist Platform; cumulative, includes informal micro units on UAP",Verified,S92,"Annexure-I total for Maharashtra, Rajya Sabha reply released by PIB on 30.03.2026. Earlier value 94,29,751 to 30.11.2025 (S01); year-wise table below still runs to Nov 2025."
 M02,Udyam-registered MSMEs (Economic Survey),6385000,enterprises,December 2025,Udyam portal (Economic Survey definition; UAP apparently excluded),Verified,S03,"62.11 lakh micro, 1.55 lakh small, 0.18 lakh medium."
 M03,Micro share of Udyam MSMEs,97.3,%,December 2025,Computed from M02 composition,Estimated,S03,62.11 / 63.85.
 M04,Employment reported on Udyam,25284000,persons,December 2025,Self-reported at registration; not independently measured,Verified,S03,
 M05,Employment reported on Udyam + UAP,29462353,persons,to 31.07.2025,Self-reported at registration,Verified,S08,
 M06,Women-owned MSMEs (Udyam + UAP),3067364,enterprises,to 31.07.2025,Ownership as declared at registration,Verified,S08,"35.3% of 87,00,197 registrations on the same base."
-M07,Maharashtra share of India Udyam + UAP,13.05,%,30.11.2025,"Computed: 94,29,751 / 7,22,32,207",Estimated,S01,IBEF reports 12.95% at 27.02.2026 (S32).
+M07,Maharashtra share of India Udyam + UAP,12.96,%,28.02.2026,"Computed: 1,01,44,478 / 7,83,02,882",Estimated,S92,Earlier 13.05% at 30.11.2025 (S01). IBEF reports 12.95% at 27.02.2026 (S32).
 M08,Nominal GSDP,5100597,Rs crore,2025-26 (Advance Estimates),Current prices,Verified,S03,
 M09,Real GSDP growth,7.9,%,2025-26 (AE),Constant 2011-12 prices,Verified,S03,2024-25: 7.3%.
 M10,Per capita state income,347903,Rs,2025-26 (AE),Current prices,Verified,S03,"National: Rs 2,19,575."
