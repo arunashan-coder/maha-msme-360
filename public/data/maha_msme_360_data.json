@@ -5,7 +5,7 @@
   "research_cutoff": "2026-12-06",
   "built": "2026-12-06",
   "note": "Researched dataset. Values carry status, period and source. Missing values are null, never zero. This JSON is the source of truth; public/index.html is rebuilt from it by scripts/build.py.",
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-15"
  },
  "sources": [
   {
@@ -880,6 +880,51 @@
    "type": "News",
    "published": "2026-12-11",
    "retrieved": "2026-12-14"
+  },
+  {
+   "id": "S98",
+   "title": "MSSIDC LinkedIn posts: National RAMP Conclave-cum-6th Meeting of the National MSME Council, New Delhi, and RAMP Excellence Award (14.12.2026)",
+   "org": "Maharashtra Small Scale Industries Development Corporation (MSSIDC)",
+   "url": "https://www.linkedin.com/company/mssidc/",
+   "type": "State corporation (social media post)",
+   "published": "2026-12-15",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S99",
+   "title": "PIB: 5th National MSME Council reviews progress of World Bank-supported RAMP (chaired by Union Minister Jitan Ram Manjhi; Dr Rajneesh, AS&DC)",
+   "org": "PIB / Ministry of MSME",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2232474",
+   "type": "Central government",
+   "published": "2026-02-24",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S100",
+   "title": "NSIC: 1st National Workshop on MSME TEAM Initiative, New Delhi (Keshvendra Kumar, JS (AFI); Ankita Pandey, Director RAMP)",
+   "org": "NSIC / Ministry of MSME",
+   "url": "https://nsic.co.in/Media/Details/4304",
+   "type": "Central PSU",
+   "published": "2026-02-24",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S101",
+   "title": "KNN India: IAS officer Bharat Khera assumes charge as Secretary, Ministry of MSME (02.05.2026)",
+   "org": "KNN India",
+   "url": "https://knnindia.co.in/news/newsdetails/msme/ias-officer-bharat-khera-assumes-charge-as-msme-ministry-secretary",
+   "type": "News",
+   "published": "2026-05-02",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S102",
+   "title": "CII press release: Bharat Khera, Secretary, Ministry of MSME, inaugurates CII MSME RISE Summit (30.06.2026)",
+   "org": "CII",
+   "url": "https://cii.in/PressreleasesDetail.aspx?id=82079",
+   "type": "Industry body",
+   "published": "2026-06-30",
+   "retrieved": "2026-12-15"
   }
  ],
  "metrics": [
@@ -3873,6 +3918,76 @@
    "status": "Corroborated",
    "note": "Earlier Collector, Chandrapur. Spelled Vinay Gauda in S95. Latest dated report seen is July 2026 (S96); no December 2026 confirmation or official page found. District rotation check, Dec 2026.",
    "email": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P28",
+   "name": "Jitan Ram Manjhi",
+   "designation": "Union Cabinet Minister for MSME (Government of India)",
+   "kind": "Political",
+   "affiliation": "HAM(S)",
+   "level": "Central",
+   "source": "S98;S99",
+   "status": "Corroborated",
+   "note": "Chairs the National MSME Council, the governing body for RAMP. Attended the National RAMP Conclave on 14.12.2026 and visited the Maharashtra RAMP stall.",
+   "email": null,
+   "phone": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P29",
+   "name": "Bharat Khera",
+   "designation": "Secretary, Ministry of MSME (Government of India), from 01.05.2026; IAS 1995, Himachal Pradesh cadre",
+   "kind": "Bureaucrat",
+   "affiliation": "IAS",
+   "level": "Central",
+   "source": "S98;S101;S102",
+   "status": "Corroborated",
+   "note": "Earlier Additional Secretary, Department of Consumer Affairs. Spoke at the National RAMP Conclave on 14.12.2026.",
+   "email": null,
+   "phone": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P30",
+   "name": "Dr. Rajneesh",
+   "designation": "Additional Secretary and Development Commissioner (MSME), Ministry of MSME",
+   "kind": "Bureaucrat",
+   "affiliation": null,
+   "level": "Central",
+   "source": "S98;S99",
+   "status": "Corroborated",
+   "note": "Heads the Office of DC(MSME). Has pressed States and UTs to speed up approved RAMP projects. Spoke at the National RAMP Conclave on 14.12.2026.",
+   "email": null,
+   "phone": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P31",
+   "name": "Keshvendra Kumar",
+   "designation": "Joint Secretary (AFI), Ministry of MSME",
+   "kind": "Bureaucrat",
+   "affiliation": null,
+   "level": "Central",
+   "source": "S98;S100",
+   "status": "Corroborated",
+   "note": "Linked to the TEAM (Trade Enablement and Marketing) initiative under RAMP. Spoke at the National RAMP Conclave on 14.12.2026.",
+   "email": null,
+   "phone": null,
+   "email_note": "Not collected - use official department channels"
+  },
+  {
+   "id": "P32",
+   "name": "Ankita Pandey",
+   "designation": "Director (RAMP), Ministry of MSME",
+   "kind": "Bureaucrat",
+   "affiliation": null,
+   "level": "Central",
+   "source": "S98;S100",
+   "status": "Corroborated",
+   "note": "Central programme lead for RAMP; the most relevant central contact for RAMP-funded skilling and export work. Spoke at the National RAMP Conclave on 14.12.2026.",
+   "email": null,
+   "phone": null,
    "email_note": "Not collected - use official department channels"
   }
  ],
@@ -7104,6 +7219,28 @@
     {
      "what": "X04 DGFT Regional Authority Mumbai address re-confirmed; raised to Verified, as_of 24 Aug 2026",
      "source": "S53"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "summary": "Owner-requested update: five Ministry of MSME officials added from the National RAMP Conclave (14 Dec 2026).",
+   "changes": [
+    {
+     "what": "New P28 Jitan Ram Manjhi, Union Minister for MSME (Corroborated)",
+     "source": "S98;S99"
+    },
+    {
+     "what": "New P29 Bharat Khera, Secretary, Ministry of MSME (Corroborated)",
+     "source": "S98;S101;S102"
+    },
+    {
+     "what": "New P30 Dr. Rajneesh, Additional Secretary and Development Commissioner (MSME) (Corroborated)",
+     "source": "S98;S99"
+    },
+    {
+     "what": "New P31 Keshvendra Kumar, Joint Secretary (AFI) and P32 Ankita Pandey, Director (RAMP) (Corroborated)",
+     "source": "S98;S100"
     }
    ]
   }
