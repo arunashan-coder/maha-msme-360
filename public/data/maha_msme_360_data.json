@@ -925,6 +925,123 @@
    "type": "Industry body",
    "published": "2026-06-30",
    "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S103",
+   "title": "Indian Trade Portal: State Export Profile 2025-26 (Overview of States' Exports, US$ million, FY2021-22 to FY2025-26)",
+   "org": "Indian Trade Portal (FIEO, Department of Commerce)",
+   "url": "https://indiantradeportal.in/vs.jsp?lang=0&id=0%2C39983%2C39987%2C39994",
+   "type": "Trade portal (DGCI&S data)",
+   "published": "2026-06-01",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S104",
+   "title": "Economic Survey of Maharashtra 2025-26, Chapter 8 (para 8.12.1: goods exports Rs 5,57,270 cr in 2024-25; Rs 4,00,685 cr in 2025-26 up to November)",
+   "org": "Directorate of Economics & Statistics, GoM",
+   "url": "https://cdnbbsr.s3waas.gov.in/s349d4b2faeb4b7b9e745775793141e2b2/uploads/2026/10/202610151773411968.pdf",
+   "type": "State government",
+   "published": "2026-03-05",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S105",
+   "title": "India Exim Bank: Promoting Exports from the MSME Sector (state shares of MSME exports, 2023-24)",
+   "org": "Export-Import Bank of India",
+   "url": "https://www.eximbankindia.in/sites/default/files/2025-07/206file.pdf",
+   "type": "Central PSU research (DGCI&S data)",
+   "published": "2025-06-01",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S106",
+   "title": "DGCI&S: Merchandise EXIM Status Report of India's MSME Sector, FY2022-23 (IEC + Udyam + trade records matched)",
+   "org": "DGCI&S, Ministry of Commerce",
+   "url": "https://dgciskol.gov.in/writereaddata/Downloads/20240108161432MSME%20SECTOR%20EXIM%20REPORT%202022-23.pdf",
+   "type": "Central government",
+   "published": "2024-01-08",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S107",
+   "title": "PIB: The MSME Revolution (exporting MSMEs 52,849 in 2020-21 to 1,73,350 in 2024-25; release dated 23.12.2024)",
+   "org": "PIB / Ministry of MSME",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2087361",
+   "type": "Central government",
+   "published": "2024-12-23",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S108",
+   "title": "FIEO: Maharashtra state export profile, FY2024-25 (district shares and destinations; cited in the 15.12.2026 research brief; fieo.org did not load on 15.12.2026)",
+   "org": "FIEO",
+   "url": "https://fieo.org/view_section.php?lang=0&id=0,2111,3093,3095",
+   "type": "Export body (DGCI&S data)",
+   "published": "2025-08-05",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S109",
+   "title": "Lok Sabha Starred Question 147 (10.02.2026): One District One Product (DPIIT), Maharashtra district statement (cited in the brief; English text not retrieved)",
+   "org": "Lok Sabha / DPIIT",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/3021766/2/AS147_WPJRMA_hindi.pdf",
+   "type": "Parliament answer",
+   "published": "2026-02-10",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S110",
+   "title": "DGCI&S Monthly Review of Foreign Trade, September 2023: top Maharashtra districts by export share (Mumbai 21.67%, Mumbai Suburban 20.71%, Pune 18.78%, Thane 8.76%)",
+   "org": "DGCI&S",
+   "url": "https://www.dgciskol.gov.in/writereaddata/Downloads/20240131141633MRFT%20September%2023%20Final%20Version.pdf",
+   "type": "Central government",
+   "published": "2024-01-31",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S111",
+   "title": "APAR Industries: awards page (Maharashtra State Export Award for FY2022-23 and FY2023-24, October 2025)",
+   "org": "APAR Industries",
+   "url": "https://apar.com/awards/",
+   "type": "Company",
+   "published": "2025-10-01",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S112",
+   "title": "Indian Pharma Post: Supriya Lifescience receives Maharashtra State Export Award for FY2022-23 and FY2023-24 (17.10.2025)",
+   "org": "Indian Pharma Post",
+   "url": "https://www.indianpharmapost.com/news/supriya-lifescience-honoured-for-outstanding-export-excellence-by-govt-of-maharashtra-18026",
+   "type": "News",
+   "published": "2025-10-17",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S113",
+   "title": "Tribune (PNN): Cupid Limited honoured at Maharashtra State Export Award ceremony 2025 (14.10.2025)",
+   "org": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/business/cupid-limited-honoured-at-maharashtra-state-export-award-ceremony-2025",
+   "type": "News (company release)",
+   "published": "2025-10-14",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S114",
+   "title": "NSE disclosure: Ken Enterprises receives Maharashtra State Export Award, Gold, Medium Scale Industries, FY2022-23 (13.10.2025)",
+   "org": "Ken Enterprises Ltd / NSE",
+   "url": "https://nsearchives.nseindia.com/corporate/KENENTERPRISES_13102025200751_Announcement_Award_recognition.pdf",
+   "type": "Stock exchange filing",
+   "published": "2025-10-13",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "id": "S115",
+   "title": "APEDA Agri Exchange: registered exporters directory (A & Z International, APMC Masala Market, Vashi)",
+   "org": "APEDA",
+   "url": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters",
+   "type": "Central government directory",
+   "published": "2026-12-15",
+   "retrieved": "2026-12-15"
   }
  ],
  "metrics": [
@@ -1235,6 +1352,72 @@
    "status": "Verified",
    "source": "S75",
    "note": "Agriculture NPA ratio 11.03% on the same table."
+  },
+  {
+   "id": "M29",
+   "label": "Merchandise exports",
+   "value": 70113.74,
+   "unit": "USD million",
+   "period": "FY2025-26",
+   "definition": "State of origin, DGCI&S series",
+   "status": "Corroborated",
+   "source": "S103",
+   "note": "Up 6.37% on FY2024-25 (US$65,912.79 mn). Still about 4.1% below FY2021-22 (US$73,119.50 mn); five-year CAGR -1.04%. Second after Gujarat."
+  },
+  {
+   "id": "M30",
+   "label": "Share of India's merchandise exports",
+   "value": 15.87,
+   "unit": "%",
+   "period": "FY2025-26",
+   "definition": "Maharashtra exports / India exports, same series",
+   "status": "Corroborated",
+   "source": "S103",
+   "note": "FY2024-25: 15% (S09). Gujarat 25.04%, Tamil Nadu 13.43% in FY2025-26."
+  },
+  {
+   "id": "M31",
+   "label": "Merchandise exports (INR), partial year",
+   "value": 400685,
+   "unit": "Rs crore",
+   "period": "FY2025-26, April-November only",
+   "definition": "Goods exports reported by the Economic Survey",
+   "status": "Verified",
+   "source": "S104",
+   "note": "Partial year: do not compare with full years or annualise. Full FY2024-25: Rs 5,57,270 cr."
+  },
+  {
+   "id": "M32",
+   "label": "Maharashtra share of India's MSME exports (value)",
+   "value": 19.2,
+   "unit": "%",
+   "period": "FY2023-24",
+   "definition": "Registered MSMEs with active Udyam and valid IEC, by state of origin",
+   "status": "Verified",
+   "source": "S105",
+   "note": "Second after Gujarat (21%); Tamil Nadu 9.8%. A value share, not a share of exporting firms."
+  },
+  {
+   "id": "M33",
+   "label": "MSME exports from Maharashtra (registered MSMEs with valid IEC)",
+   "value": 24249.66,
+   "unit": "USD million",
+   "period": "FY2022-23",
+   "definition": "DGCI&S match of DGFT IEC records, Udyam and shipping data",
+   "status": "Unverified",
+   "source": "S106",
+   "note": "19.32% of India's registered-MSME exports. Equal to about 33.5% of the state's US$72.44 bn merchandise exports that year (calculated, same DGCI&S base). Second check on 15.12.2026 could not open the DGCI&S report; the value is from a secondary study quoting it."
+  },
+  {
+   "id": "M34",
+   "label": "Exporting MSMEs in India (national count)",
+   "value": 173350,
+   "unit": "enterprises",
+   "period": "2024-25, as reported on 23.12.2024 (part year)",
+   "definition": "Registered MSMEs with export activity",
+   "status": "Verified",
+   "source": "S107",
+   "note": "National count only. No Maharashtra count is published; do not apportion it by the 19.2% value share."
   }
  ],
  "registrations_by_year": {
@@ -1333,7 +1516,8 @@
    "emp_per_enterprise": 3.39,
    "pci_2024_25": 317801,
    "exports_usd_bn_fy25": 65.91,
-   "exports_source": "S09"
+   "exports_source": "S09",
+   "exports_usd_bn_fy26": 70.11
   },
   {
    "state": "Uttar Pradesh",
@@ -1343,7 +1527,8 @@
    "emp_per_enterprise": 4.16,
    "pci_2024_25": null,
    "exports_usd_bn_fy25": 22.0,
-   "exports_source": "S30"
+   "exports_source": "S30",
+   "exports_usd_bn_fy26": 22.77
   },
   {
    "state": "Tamil Nadu",
@@ -1353,7 +1538,8 @@
    "emp_per_enterprise": 5.21,
    "pci_2024_25": 361619,
    "exports_usd_bn_fy25": 52.1,
-   "exports_source": "S30"
+   "exports_source": "S30",
+   "exports_usd_bn_fy26": 59.31
   },
   {
    "state": "Gujarat",
@@ -1362,8 +1548,9 @@
    "women_share_pct": 27.5,
    "emp_per_enterprise": 3.94,
    "pci_2024_25": 327195,
-   "exports_usd_bn_fy25": null,
-   "exports_source": null
+   "exports_usd_bn_fy25": 116.35,
+   "exports_source": "S103",
+   "exports_usd_bn_fy26": 110.63
   },
   {
    "state": "Karnataka",
@@ -1373,7 +1560,8 @@
    "emp_per_enterprise": 5.32,
    "pci_2024_25": 380906,
    "exports_usd_bn_fy25": 30.5,
-   "exports_source": "S30"
+   "exports_source": "S30",
+   "exports_usd_bn_fy26": 34.4
   },
   {
    "state": "Telangana",
@@ -1383,7 +1571,8 @@
    "emp_per_enterprise": null,
    "pci_2024_25": 387623,
    "exports_usd_bn_fy25": 19.1,
-   "exports_source": "S29"
+   "exports_source": "S29",
+   "exports_usd_bn_fy26": 13.87
   },
   {
    "state": "Rajasthan",
@@ -1393,7 +1582,8 @@
    "emp_per_enterprise": null,
    "pci_2024_25": null,
    "exports_usd_bn_fy25": null,
-   "exports_source": null
+   "exports_source": null,
+   "exports_usd_bn_fy26": null
   },
   {
    "state": "West Bengal",
@@ -1403,10 +1593,11 @@
    "emp_per_enterprise": null,
    "pci_2024_25": null,
    "exports_usd_bn_fy25": null,
-   "exports_source": null
+   "exports_source": null,
+   "exports_usd_bn_fy26": null
   }
  ],
- "interstate_note": "Registrations S01 (Verified). Per-lakh uses Census 2011 population - an outdated denominator, so treat as Estimated. Women share & employment/enterprise from S08 (to 31.07.2025). Per-capita income 2024-25 FRE from S28. Gujarat FY25 exports: Rs 9.83 lakh cr / 26.6% of India (S31, INR basis - not shown in USD column to avoid mixing bases).",
+ "interstate_note": "Registrations S01 (Verified). Per-lakh uses Census 2011 population - an outdated denominator, so treat as Estimated. Women share & employment/enterprise from S08 (to 31.07.2025). Per-capita income 2024-25 FRE from S28. Gujarat FY25 in rupees: Rs 9.83 lakh cr / 26.6% of India (S31); the USD column now uses the Trade Portal's US$ value. FY2025-26 exports (US$ bn) and Gujarat FY2024-25 (US$116.35 bn) from the Indian Trade Portal State Export Profile 2025-26 (S103); Rajasthan and West Bengal not captured.",
  "districts": [
   {
    "id": "D-MumbaiCity",
@@ -1451,10 +1642,26 @@
     "Udyam Assist (UAP) district split": "Ministry of MSME / Udyam portal dashboard",
     "Latest (2025-26) district registrations": "Lok Sabha annexures / Udyam dashboard - not retrieved",
     "District Domestic Product & per-capita income": "DES Maharashtra (District Socio-Economic Review)",
-    "District exports": "DGCI&S district data / DGFT District Export Action Plan",
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
-    "District industrial & export action plans": "DIC / District Export Promotion Committee"
+    "District industrial & export action plans": "DIC / District Export Promotion Committee",
+    "District export values (rupees/US$) and commodity mix": "DGCI&S district data / DGFT District Export Action Plan"
+   },
+   "exports_fy25": {
+    "share_pct": 16.53,
+    "period": "FY2024-25",
+    "status": "Unverified",
+    "source": "S108;S110",
+    "note": "Share of state merchandise export value by declared district; not a share of exporting firms. Head-office and merchant exporters can place value in Mumbai although production is elsewhere."
+   },
+   "odop_2026": {
+    "products": [
+     "Gems and jewellery",
+     "Leather"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1497,10 +1704,26 @@
     "Udyam Assist (UAP) district split": "Ministry of MSME / Udyam portal dashboard",
     "Latest (2025-26) district registrations": "Lok Sabha annexures / Udyam dashboard - not retrieved",
     "District Domestic Product & per-capita income": "DES Maharashtra (District Socio-Economic Review)",
-    "District exports": "DGCI&S district data / DGFT District Export Action Plan",
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
-    "District industrial & export action plans": "DIC / District Export Promotion Committee"
+    "District industrial & export action plans": "DIC / District Export Promotion Committee",
+    "District export values (rupees/US$) and commodity mix": "DGCI&S district data / DGFT District Export Action Plan"
+   },
+   "exports_fy25": {
+    "share_pct": 19.38,
+    "period": "FY2024-25",
+    "status": "Unverified",
+    "source": "S108;S110",
+    "note": "Share of state merchandise export value by declared district; not a share of exporting firms. Head-office and merchant exporters can place value in Mumbai although production is elsewhere."
+   },
+   "odop_2026": {
+    "products": [
+     "Gems and jewellery",
+     "Marine produce"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1552,10 +1775,26 @@
     "Udyam Assist (UAP) district split": "Ministry of MSME / Udyam portal dashboard",
     "Latest (2025-26) district registrations": "Lok Sabha annexures / Udyam dashboard - not retrieved",
     "District Domestic Product & per-capita income": "DES Maharashtra (District Socio-Economic Review)",
-    "District exports": "DGCI&S district data / DGFT District Export Action Plan",
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
-    "District industrial & export action plans": "DIC / District Export Promotion Committee"
+    "District industrial & export action plans": "DIC / District Export Promotion Committee",
+    "District export values (rupees/US$) and commodity mix": "DGCI&S district data / DGFT District Export Action Plan"
+   },
+   "exports_fy25": {
+    "share_pct": 9.18,
+    "period": "FY2024-25",
+    "status": "Unverified",
+    "source": "S108;S110",
+    "note": "Share of state merchandise export value by declared district; not a share of exporting firms. Head-office and merchant exporters can place value in Mumbai although production is elsewhere."
+   },
+   "odop_2026": {
+    "products": [
+     "Garments and textiles",
+     "Millets"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1591,10 +1830,26 @@
     "Udyam Assist (UAP) district split": "Ministry of MSME / Udyam portal dashboard",
     "Latest (2025-26) district registrations": "Lok Sabha annexures / Udyam dashboard - not retrieved",
     "District Domestic Product & per-capita income": "DES Maharashtra (District Socio-Economic Review)",
-    "District exports": "DGCI&S district data / DGFT District Export Action Plan",
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
-    "District industrial & export action plans": "DIC / District Export Promotion Committee"
+    "District industrial & export action plans": "DIC / District Export Promotion Committee",
+    "District export values (rupees/US$) and commodity mix": "DGCI&S district data / DGFT District Export Action Plan"
+   },
+   "exports_fy25": {
+    "share_pct": 5.41,
+    "period": "FY2024-25",
+    "status": "Unverified",
+    "source": "S108;S110",
+    "note": "Share of state merchandise export value by declared district; not a share of exporting firms. Head-office and merchant exporters can place value in Mumbai although production is elsewhere."
+   },
+   "odop_2026": {
+    "products": [
+     "Dahanu Gholvad chikoo",
+     "Marine produce"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1631,10 +1886,26 @@
     "Udyam Assist (UAP) district split": "Ministry of MSME / Udyam portal dashboard",
     "Latest (2025-26) district registrations": "Lok Sabha annexures / Udyam dashboard - not retrieved",
     "District Domestic Product & per-capita income": "DES Maharashtra (District Socio-Economic Review)",
-    "District exports": "DGCI&S district data / DGFT District Export Action Plan",
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
-    "District industrial & export action plans": "DIC / District Export Promotion Committee"
+    "District industrial & export action plans": "DIC / District Export Promotion Committee",
+    "District export values (rupees/US$) and commodity mix": "DGCI&S district data / DGFT District Export Action Plan"
+   },
+   "exports_fy25": {
+    "share_pct": 7.67,
+    "period": "FY2024-25",
+    "status": "Unverified",
+    "source": "S108;S110",
+    "note": "Share of state merchandise export value by declared district; not a share of exporting firms. Head-office and merchant exporters can place value in Mumbai although production is elsewhere."
+   },
+   "odop_2026": {
+    "products": [
+     "Marine produce",
+     "Iron and steel"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1674,6 +1945,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Alphonso mangoes",
+     "Marine produce"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1714,6 +2001,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Vengurla cashew",
+     "Devgad Alphonso mango"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1767,10 +2070,26 @@
     "Udyam Assist (UAP) district split": "Ministry of MSME / Udyam portal dashboard",
     "Latest (2025-26) district registrations": "Lok Sabha annexures / Udyam dashboard - not retrieved",
     "District Domestic Product & per-capita income": "DES Maharashtra (District Socio-Economic Review)",
-    "District exports": "DGCI&S district data / DGFT District Export Action Plan",
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
-    "District industrial & export action plans": "DIC / District Export Promotion Committee"
+    "District industrial & export action plans": "DIC / District Export Promotion Committee",
+    "District export values (rupees/US$) and commodity mix": "DGCI&S district data / DGFT District Export Action Plan"
+   },
+   "exports_fy25": {
+    "share_pct": 20.82,
+    "period": "FY2024-25",
+    "status": "Unverified",
+    "source": "S108;S110",
+    "note": "Share of state merchandise export value by declared district; not a share of exporting firms. Head-office and merchant exporters can place value in Mumbai although production is elsewhere."
+   },
+   "odop_2026": {
+    "products": [
+     "Engineering goods",
+     "Frozen food"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1808,10 +2127,26 @@
     "Udyam Assist (UAP) district split": "Ministry of MSME / Udyam portal dashboard",
     "Latest (2025-26) district registrations": "Lok Sabha annexures / Udyam dashboard - not retrieved",
     "District Domestic Product & per-capita income": "DES Maharashtra (District Socio-Economic Review)",
-    "District exports": "DGCI&S district data / DGFT District Export Action Plan",
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
-    "District industrial & export action plans": "DIC / District Export Promotion Committee"
+    "District industrial & export action plans": "DIC / District Export Promotion Committee",
+    "District export values (rupees/US$) and commodity mix": "DGCI&S district data / DGFT District Export Action Plan"
+   },
+   "exports_fy25": {
+    "share_pct": 2.18,
+    "period": "FY2024-25",
+    "status": "Unverified",
+    "source": "S108;S110",
+    "note": "Share of state merchandise export value by declared district; not a share of exporting firms. Head-office and merchant exporters can place value in Mumbai although production is elsewhere."
+   },
+   "odop_2026": {
+    "products": [
+     "Strawberries",
+     "Jaggery"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1852,6 +2187,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Turmeric",
+     "Pump spares"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1891,6 +2242,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Terry towels",
+     "Pomegranates"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1933,6 +2300,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Jaggery and sugarcane products",
+     "Engineering"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -1974,10 +2357,26 @@
     "Udyam Assist (UAP) district split": "Ministry of MSME / Udyam portal dashboard",
     "Latest (2025-26) district registrations": "Lok Sabha annexures / Udyam dashboard - not retrieved",
     "District Domestic Product & per-capita income": "DES Maharashtra (District Socio-Economic Review)",
-    "District exports": "DGCI&S district data / DGFT District Export Action Plan",
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
-    "District industrial & export action plans": "DIC / District Export Promotion Committee"
+    "District industrial & export action plans": "DIC / District Export Promotion Committee",
+    "District export values (rupees/US$) and commodity mix": "DGCI&S district data / DGFT District Export Action Plan"
+   },
+   "exports_fy25": {
+    "share_pct": 4.36,
+    "period": "FY2024-25",
+    "status": "Unverified",
+    "source": "S108;S110",
+    "note": "Share of state merchandise export value by declared district; not a share of exporting firms. Head-office and merchant exporters can place value in Mumbai although production is elsewhere."
+   },
+   "odop_2026": {
+    "products": [
+     "Grapes and raisins",
+     "Paithani sarees"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2014,6 +2413,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "De-oiled cake",
+     "Textiles"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2051,6 +2466,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Chilli powder",
+     "Textiles"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2089,6 +2520,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Bananas",
+     "Plastic PVC pipes"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2140,6 +2587,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Cane sugar",
+     "Dairy products"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2180,10 +2643,26 @@
     "Udyam Assist (UAP) district split": "Ministry of MSME / Udyam portal dashboard",
     "Latest (2025-26) district registrations": "Lok Sabha annexures / Udyam dashboard - not retrieved",
     "District Domestic Product & per-capita income": "DES Maharashtra (District Socio-Economic Review)",
-    "District exports": "DGCI&S district data / DGFT District Export Action Plan",
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
-    "District industrial & export action plans": "DIC / District Export Promotion Committee"
+    "District industrial & export action plans": "DIC / District Export Promotion Committee",
+    "District export values (rupees/US$) and commodity mix": "DGCI&S district data / DGFT District Export Action Plan"
+   },
+   "exports_fy25": {
+    "share_pct": 4.81,
+    "period": "FY2024-25",
+    "status": "Unverified",
+    "source": "S108;S110",
+    "note": "Share of state merchandise export value by declared district; not a share of exporting firms. Head-office and merchant exporters can place value in Mumbai although production is elsewhere."
+   },
+   "odop_2026": {
+    "products": [
+     "Marathwada Kesar mango",
+     "Auto components"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2220,6 +2699,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Sweet orange",
+     "TMT steel bars"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2258,6 +2753,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Cotton and cottonseed oil",
+     "Custard apple"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2296,6 +2807,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Pulses",
+     "Sugar"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2332,6 +2859,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Soybean products",
+     "Pulses"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2368,6 +2911,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Soybean products",
+     "Spices"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2406,6 +2965,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Hara bhara gram",
+     "Jaggery"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2440,6 +3015,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Turmeric",
+     "Soybean products"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2475,6 +3066,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Textiles",
+     "Mandarin orange"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2510,6 +3117,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Cotton ginning",
+     "Pulses"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2544,6 +3167,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Soybean products",
+     "Cotton textiles"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2580,6 +3219,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Cotton products",
+     "Seeds for planting"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2615,6 +3270,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Cotton ginning",
+     "Dolomite and limestone"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2665,10 +3336,26 @@
     "Udyam Assist (UAP) district split": "Ministry of MSME / Udyam portal dashboard",
     "Latest (2025-26) district registrations": "Lok Sabha annexures / Udyam dashboard - not retrieved",
     "District Domestic Product & per-capita income": "DES Maharashtra (District Socio-Economic Review)",
-    "District exports": "DGCI&S district data / DGFT District Export Action Plan",
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
-    "District industrial & export action plans": "DIC / District Export Promotion Committee"
+    "District industrial & export action plans": "DIC / District Export Promotion Committee",
+    "District export values (rupees/US$) and commodity mix": "DGCI&S district data / DGFT District Export Action Plan"
+   },
+   "exports_fy25": {
+    "share_pct": 3.11,
+    "period": "FY2024-25",
+    "status": "Unverified",
+    "source": "S108;S110",
+    "note": "Share of state merchandise export value by declared district; not a share of exporting firms. Head-office and merchant exporters can place value in Mumbai although production is elsewhere."
+   },
+   "odop_2026": {
+    "products": [
+     "Nagpur oranges",
+     "Engineering"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2705,6 +3392,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Cotton yarn",
+     "Waigaon turmeric"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2739,6 +3442,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Rice",
+     "Mineral-based products"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2776,6 +3495,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Rice",
+     "Bamboo articles"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2811,6 +3546,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Rice",
+     "Bamboo products"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   },
   {
@@ -2846,6 +3597,22 @@
     "Credit-deposit ratio (district)": "SLBC Maharashtra quarterly agenda (Bank of Maharashtra)",
     "Collector, ZP CEO, GM-DIC, LDM, NABARD DDM names": "District Collectorate website / GAD transfer orders",
     "District industrial & export action plans": "DIC / District Export Promotion Committee"
+   },
+   "exports_fy25": {
+    "share_pct": null,
+    "period": "FY2024-25",
+    "status": "Unavailable",
+    "source": null,
+    "note": "Not in the top ten of the FY2024-25 profile."
+   },
+   "odop_2026": {
+    "products": [
+     "Rice",
+     "Forest products"
+    ],
+    "status": "Unverified",
+    "source": "S109",
+    "note": "Two focus products per district from the ODOP statement in the Lok Sabha on 10.02.2026, as quoted in the 15.12.2026 brief. The question is confirmed; the English statement was not retrieved."
    }
   }
  ],
@@ -3539,6 +4306,127 @@
    "status": "Disputed",
    "confidence": "Medium",
    "commentary": "Ask MIDC for the current land bank figure."
+  },
+  {
+   "metric": "Brief 15.12.2026: FY2025-26 exports and share",
+   "previous_value": "US$70.11 bn, +6.37%, 15.87% share",
+   "previous_period": "FY2025-26",
+   "latest_value": "US$70,113.74 mn; +6.37%; 15.87%; CAGR -1.04%",
+   "current_period": "FY2025-26",
+   "latest_source": "S103",
+   "status": "Verified",
+   "confidence": "High",
+   "commentary": "Matches the Indian Trade Portal state table exactly. Added as M29 and M30."
+  },
+  {
+   "metric": "Brief 15.12.2026: five-year US$ series and changes",
+   "previous_value": "73.12, 72.44, 67.20, 65.91, 70.11",
+   "previous_period": "FY22-FY26",
+   "latest_value": "Same; changes -0.93%, -7.23%, -1.92%, +6.37% recomputed",
+   "current_period": "FY22-FY26",
+   "latest_source": "S103;S09",
+   "status": "Verified",
+   "confidence": "High",
+   "commentary": "Arithmetic checked. The brief says the Trade Portal and parliamentary FY25 values differ slightly; they are identical (US$65,912.79 mn)."
+  },
+  {
+   "metric": "Brief 15.12.2026: rupee exports",
+   "previous_value": "Rs 5,57,270 cr FY25; Rs 4,00,685 cr FY26 to November",
+   "previous_period": "FY25 / FY26 part",
+   "latest_value": "Confirmed in Economic Survey para 8.12.1",
+   "current_period": "FY25 / FY26 Apr-Nov",
+   "latest_source": "S104",
+   "status": "Verified",
+   "confidence": "High",
+   "commentary": "Also resolves the earlier flag on the Apr-Sep 2025 figure (Rs 1,44,281 cr), which is inconsistent with the same reply's annexure."
+  },
+  {
+   "metric": "Brief 15.12.2026: district shares FY25",
+   "previous_value": "Pune 20.82%, Mumbai Suburban 19.38%, Mumbai City 16.53% ... top five 73.58%",
+   "previous_period": "FY2024-25",
+   "latest_value": "Shares stored as given; sums recomputed (56.73 / 73.58 / 93.45)",
+   "current_period": "FY2024-25",
+   "latest_source": "S108;S110",
+   "status": "Unverified",
+   "confidence": "Medium",
+   "commentary": "FIEO profile could not be opened. DGCI&S monthly reviews show the same leading districts with similar shares, so the order is plausible."
+  },
+  {
+   "metric": "Brief 15.12.2026: sector mix FY25",
+   "previous_value": "Gems and jewellery 20.8%, electronics 19.3%, engineering 11.0% ...",
+   "previous_period": "FY2024-25",
+   "latest_value": "Sector values match the USQ 1410 annexure; other 17 sectors Rs 47,734 cr",
+   "current_period": "FY2024-25",
+   "latest_source": "S10",
+   "status": "Verified",
+   "confidence": "High",
+   "commentary": "Recomputed from the annexure. Note the annexure labels its unit 'INR Lakh Cr' in error."
+  },
+  {
+   "metric": "Brief 15.12.2026: MSME export share",
+   "previous_value": "19.2% of India's registered-MSME exports, second",
+   "previous_period": "FY2023-24",
+   "latest_value": "Exim Bank: Gujarat 21%, Maharashtra 19.2%, Tamil Nadu 9.8%",
+   "current_period": "FY2023-24",
+   "latest_source": "S105",
+   "status": "Verified",
+   "confidence": "High",
+   "commentary": "Added as M32 (Verified). DGCI&S FY23 value US$24,249.66 mn (19.32%) added as M33 but Unverified: the report would not open."
+  },
+  {
+   "metric": "Brief 15.12.2026: India exporting MSMEs",
+   "previous_value": "1,73,350 in FY2024-25",
+   "previous_period": "FY2024-25",
+   "latest_value": "1,73,350 reported on 23.12.2024",
+   "current_period": "2024-25 part year",
+   "latest_source": "S107",
+   "status": "Revised",
+   "confidence": "Medium",
+   "commentary": "The count was published before the year ended, so it is a part-year figure. Added as M34 with that period."
+  },
+  {
+   "metric": "Brief 15.12.2026: registrations date and activity mix",
+   "previous_value": "1,01,44,478 'as of April 2026'; 20,88,380 manufacturing, 39,31,560 services, 41,24,538 trading",
+   "previous_period": "Apr 2026",
+   "latest_value": "1,01,44,478 is the count to 28.02.2026 (PIB, 30.03.2026); activity split sums correctly but its Lok Sabha source was not found",
+   "current_period": "28.02.2026",
+   "latest_source": "S92",
+   "status": "Revised",
+   "confidence": "Medium",
+   "commentary": "Date corrected. Activity split (about 21% manufacturing, 39% services, 41% trading) kept out of the metrics until the reply is found."
+  },
+  {
+   "metric": "Brief 15.12.2026: Export Promotion Policy 2023 incentives",
+   "previous_value": "Up to Rs 50 cr for projects and Rs 100 cr for parks",
+   "previous_period": "2023 policy",
+   "latest_value": "Confirmed in Lok Sabha reply of 09.12.2025",
+   "current_period": "Dec 2025",
+   "latest_source": "S10",
+   "status": "Verified",
+   "confidence": "High",
+   "commentary": "Added to SC22. The PIB reference to a 2025 'Export Growth Policy' with the same amounts likely describes this policy."
+  },
+  {
+   "metric": "Brief 15.12.2026: ODOP statement 10.02.2026",
+   "previous_value": "Two products per district for all 36 districts",
+   "previous_period": "10.02.2026",
+   "latest_value": "Lok Sabha Starred Q 147 on ODOP on that date confirmed; product list not retrieved",
+   "current_period": "10.02.2026",
+   "latest_source": "S109",
+   "status": "Unverified",
+   "confidence": "Low",
+   "commentary": "Stored per district as odop_2026 alongside the 2022 booklet list."
+  },
+  {
+   "metric": "Brief 15.12.2026: exporter examples",
+   "previous_value": "Seven firms",
+   "previous_period": "2025-26",
+   "latest_value": "APAR, Ken Enterprises and A & Z International verified; Supriya and Cupid corroborated; Connectwell and A & Y Corporation not confirmed",
+   "current_period": "Oct 2025 to Dec 2026",
+   "latest_source": "S111;S112;S113;S114;S115",
+   "status": "Revised",
+   "confidence": "Medium",
+   "commentary": "Ken Enterprises' award was in the Medium Scale Industries category, the only MSME signal among the seven."
   }
  ],
  "people": [
@@ -5925,8 +6813,8 @@
    "department": "Industries, Energy, Labour and Mining Department",
    "agency": "Directorate of Industries, DICs",
    "launch": "2023",
-   "maharashtra": "State-wide; reported targets US$150 bn exports by FY2027-28 and 30 export-oriented parks",
-   "source": "S68;S69",
+   "maharashtra": "State-wide; reported targets US$150 bn exports by FY2027-28 and 30 export-oriented parks; Parliament reply of 09.12.2025: financial assistance up to Rs 50 cr for export-oriented projects and up to Rs 100 cr for export-oriented industrial parks, plus MSME interest subsidy, ECGC premium refund, logistics and exhibition support",
+   "source": "S68;S69;S10",
    "confidence": "Corroborated",
    "private_role": "Export readiness and ODOP market-linkage support"
   }
@@ -6537,7 +7425,7 @@
     7
    ],
    "capability": "Existing capability",
-   "evidence": "State exports fell 9% FY23-FY25; RAMP already funds export workshops and an IIM accelerator",
+   "evidence": "State exports fell 9% FY23-FY25, then recovered 6.4% to US$70.1 bn in FY26 (S103); RAMP already funds export workshops and an IIM accelerator",
    "pilot_district": "Chhatrapati Sambhajinagar, Kolhapur, Nagpur",
    "first_contact": "MSSIDC / MSME Commissionerate",
    "confidence": "Medium",
@@ -6565,7 +7453,7 @@
     7
    ],
    "capability": "Existing capability + new module",
-   "evidence": "131 ODOP products across 36 districts; Maharashtra exports declining while TN/Telangana grow; Industries Minister called for doubling exports at the DGFT FTA workshop (PIB, Dec 2026)",
+   "evidence": "131 ODOP products across 36 districts; Maharashtra exports declining while TN/Telangana grow; Industries Minister called for doubling exports at the DGFT FTA workshop (PIB, Dec 2026); brief (15.12.2026): no state count of MSME exporters exists, so a first-time exporter list must be built and verified firm by firm",
    "pilot_district": "Solapur, Jalgaon, Ratnagiri",
    "first_contact": "Commissioner of Industries (Export division)",
    "confidence": "Medium",
@@ -6936,6 +7824,12 @@
  "feeds": {
   "developments": [
    {
+    "date": "2026-06-01",
+    "label": "FY2025-26",
+    "text": "Maharashtra merchandise exports recovered to US$70.11 bn in FY2025-26, up 6.37%, keeping second place with a 15.87% share.",
+    "source": "S103"
+   },
+   {
     "date": "2025-11-30",
     "label": "Nov 2025",
     "text": "Udyam + UAP registrations reached 94.3 lakh, up from 36.7 lakh Udyam-only in Dec 2023, mostly through the Udyam Assist Platform.",
@@ -7076,8 +7970,8 @@
    {
     "date": "2026-12-04",
     "label": "4 Dec 2026",
-    "text": "PIB release refers to a Maharashtra State Export Growth Policy 2025 with incentives up to Rs 50 crore for export projects and Rs 100 crore for export parks; not yet matched to a GR.",
-    "source": "S86",
+    "text": "PIB release refers to a Maharashtra State Export Growth Policy 2025 with incentives up to Rs 50 crore for export projects and Rs 100 crore for export parks; not yet matched to a GR. The same amounts are attributed to the Export Promotion Policy 2023 in a Lok Sabha reply of 09.12.2025.",
+    "source": "S86;S10",
     "status": "Unverified"
    },
    {
@@ -7241,6 +8135,36 @@
     {
      "what": "New P31 Keshvendra Kumar, Joint Secretary (AFI) and P32 Ankita Pandey, Director (RAMP) (Corroborated)",
      "source": "S98;S100"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "summary": "Owner-supplied research brief on Maharashtra exports and MSMEs checked claim by claim; verified figures added to the export, economy, district and sector views.",
+   "changes": [
+    {
+     "what": "New M29 to M31: FY2025-26 exports US$70.11 bn, 15.87% share, Rs 4,00,685 cr to November 2025",
+     "source": "S103;S104"
+    },
+    {
+     "what": "New M32 to M34: MSME export share 19.2% (FY24), MSME exports US$24.25 bn (FY23), 1,73,350 exporting MSMEs nationally (part year)",
+     "source": "S105;S106;S107"
+    },
+    {
+     "what": "New exports block: FY22 to FY26 series, FY25 sector mix, destinations, district concentration, exporter examples, caveats",
+     "source": "S103;S10;S108;S111;S112;S113;S114;S115"
+    },
+    {
+     "what": "Districts: FY25 export share for ten districts and ODOP 2026 products for all 36 (both Unverified)",
+     "source": "S108;S109;S110"
+    },
+    {
+     "what": "Inter-state table: FY2025-26 exports and Gujarat FY2024-25 value added",
+     "source": "S103"
+    },
+    {
+     "what": "SC22 Export Promotion Policy 2023 incentives confirmed; audit records for 11 claims in the brief",
+     "source": "S10"
     }
    ]
   }
@@ -8535,5 +9459,227 @@
    "source": "S67",
    "note": "Chamber-run with public-sector (NABARD) support rather than a government office."
   }
- ]
+ ],
+ "exports": {
+  "usd_series": {
+   "years": [
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+   ],
+   "values_mn": [
+    73119.5,
+    72437.52,
+    67201.71,
+    65912.79,
+    70113.74
+   ],
+   "status": "Corroborated",
+   "source": "S103;S09",
+   "note": "One consistent DGCI&S-based series. FY2022-23 to FY2024-25 match the Lok Sabha reply of 17.03.2026 exactly."
+  },
+  "inr_series": {
+   "years": [
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26 Apr-Nov*"
+   ],
+   "values_cr": [
+    545083.65,
+    581439.42,
+    556400.42,
+    557270.67,
+    400685
+   ],
+   "status": "Verified",
+   "source": "S10;S104",
+   "note": "The Apr-Sep 2025 figure of Rs 1,44,281 cr in the Lok Sabha reply of 09.12.2025 is inconsistent with its own annexure (Rs 2,97,163 cr) and with the Economic Survey (Rs 4,00,685 cr to November). It is no longer charted."
+  },
+  "sectors_fy25": {
+   "rows": [
+    {
+     "k": "Gems and jewellery",
+     "v": 115843.26
+    },
+    {
+     "k": "Electronics and electrical",
+     "v": 107436.25
+    },
+    {
+     "k": "Engineering",
+     "v": 61214.46
+    },
+    {
+     "k": "Chemicals",
+     "v": 58252.08
+    },
+    {
+     "k": "Pharmaceuticals",
+     "v": 34578.44
+    },
+    {
+     "k": "Agri and horticulture",
+     "v": 33260.85
+    },
+    {
+     "k": "Textiles and apparel",
+     "v": 32224.46
+    },
+    {
+     "k": "Metalware",
+     "v": 27406.23
+    },
+    {
+     "k": "Agro and food processing",
+     "v": 22005.74
+    },
+    {
+     "k": "Iron and steel",
+     "v": 17315.28
+    },
+    {
+     "k": "Other 17 sectors combined",
+     "v": 47733.62
+    }
+   ],
+   "total_cr": 557270.67,
+   "status": "Verified",
+   "source": "S10",
+   "note": "From the sector annexure to Lok Sabha USQ 1410 (09.12.2025). Annexure header says 'INR Lakh Cr' but values are in Rs crore (grand total equals part (b))."
+  },
+  "destinations_fy25": {
+   "rows": [
+    {
+     "k": "United States",
+     "v": 20.93
+    },
+    {
+     "k": "UAE",
+     "v": 9.9
+    },
+    {
+     "k": "Hong Kong",
+     "v": 4.22
+    },
+    {
+     "k": "United Kingdom",
+     "v": 3.08
+    },
+    {
+     "k": "Belgium",
+     "v": 2.6
+    }
+   ],
+   "top10_pct": 51.71,
+   "status": "Unverified",
+   "source": "S108",
+   "note": "FIEO profile as quoted in the brief; not opened. The MAITRI FY2023-24 list has the same top three (USA, UAE, Hong Kong)."
+  },
+  "district_concentration": {
+   "top3_pct": 56.73,
+   "top5_pct": 73.58,
+   "top10_pct": 93.45,
+   "status": "Unverified",
+   "source": "S108;S110",
+   "note": "Sums of the FIEO FY2024-25 shares (arithmetic checked). DGCI&S monthly reviews in 2022-23 show the same five districts leading with similar shares (S110)."
+  },
+  "caveats": [
+   "Merchandise only. Software and other services exports need separate sources (the Economic Survey reports software exports of Rs 1,74,798 cr to January 2026).",
+   "Port throughput is cargo handled at a port; do not add it to state-of-origin exports.",
+   "District attribution follows the exporter's declared location, so Mumbai can hold value produced elsewhere. Confirm the factory and shipping origin before field visits.",
+   "No verified count of active Maharashtra MSME exporters, or of their districts, is published. Value shares are not firm-count shares."
+  ],
+  "exporters": [
+   {
+    "name": "APAR Industries",
+    "place": "Rabale, Navi Mumbai (Thane)",
+    "district": "Thane",
+    "product": "Conductors, cables and speciality oils",
+    "evidence": "Maharashtra State Export Award for FY2022-23 and FY2023-24 (Oct 2025)",
+    "msme": "Large company; not an MSME",
+    "status": "Verified",
+    "source": "S111"
+   },
+   {
+    "name": "Supriya Lifescience",
+    "place": "Lote Parshuram MIDC, Khed, Ratnagiri",
+    "district": "Ratnagiri",
+    "product": "Active pharmaceutical ingredients",
+    "evidence": "Maharashtra State Export Award for FY2022-23 and FY2023-24; Lote facility",
+    "msme": "Size not verified",
+    "status": "Corroborated",
+    "source": "S112"
+   },
+   {
+    "name": "Cupid Limited",
+    "place": "Sinnar, Nashik",
+    "district": "Nashik",
+    "product": "Condoms and healthcare products",
+    "evidence": "Maharashtra State Export Award ceremony 2025; markets in Africa, Latin America, Asia, Europe",
+    "msme": "Size not verified",
+    "status": "Corroborated",
+    "source": "S113"
+   },
+   {
+    "name": "Ken Enterprises",
+    "place": "Ichalkaranji, Kolhapur",
+    "district": "Kolhapur",
+    "product": "Greige and finished fabrics",
+    "evidence": "Maharashtra State Export Award, Gold, Medium Scale Industries category, FY2022-23",
+    "msme": "Award category: Medium Scale Industries (check current Udyam status)",
+    "status": "Verified",
+    "source": "S114"
+   },
+   {
+    "name": "A & Z International",
+    "place": "APMC Masala Market, Vashi, Navi Mumbai",
+    "district": "Thane",
+    "product": "Spices, pickles, mango pulp, processed foods",
+    "evidence": "Listed in APEDA's registered exporters directory (seen in a directory search result on 15.12.2026; not re-found by the second check)",
+    "msme": "Size not verified",
+    "status": "Corroborated",
+    "source": "S115"
+   },
+   {
+    "name": "Connectwell",
+    "place": "Maharashtra (site not confirmed)",
+    "district": null,
+    "product": "Industrial connectivity products",
+    "evidence": "Brief reports a Maharashtra State Export Award; not confirmed",
+    "msme": "Size not verified",
+    "status": "Unverified",
+    "source": null
+   },
+   {
+    "name": "A & Y Corporation",
+    "place": "Kondhwa, Pune (per brief)",
+    "district": "Pune",
+    "product": "APEDA scheduled products (per brief)",
+    "evidence": "Brief cites APEDA directory; listing not found on 15.12.2026",
+    "msme": "Size not verified",
+    "status": "Unverified",
+    "source": null
+   }
+  ],
+  "validation_plan": [
+   {
+    "period": "Days 1-30",
+    "output": "Request district exporter counts from DGFT and state authorities. Compile 100 candidate firms across three clusters."
+   },
+   {
+    "period": "Days 31-60",
+    "output": "Verify 30 firms through public sources and direct discussions. Record current exports, products, pain points and consent for follow-up."
+   },
+   {
+    "period": "Days 61-90",
+    "output": "Run 3 to 5 pilots. Measure documentation time, exception rate and cost per shipment against a baseline."
+   }
+  ],
+  "counting_method": "To count MSME exporters, request a DGCI&S matched dataset for one financial year: distinct IEC, declared district and unit address, Udyam status and classification date, shipment date and FOB value, product code and destination. Count share by number (distinct matched MSME exporters / all distinct active exporters) and by value (FOB) separately, and state the unmatched share.",
+  "brief": "Research brief 'Maharashtra exports and MSMEs' (15.12.2026), checked claim by claim on 15.12.2026"
+ }
 }
